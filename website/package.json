@@ -1,0 +1,20 @@
+{
+  "name": "coordination-under-incomplete-information-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "data": "python3 build/project_data.py",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run data && tsc --noEmit && vite build",
+    "check": "python3 build/check_projection.py",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0"
+  }
+}

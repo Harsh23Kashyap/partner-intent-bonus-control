@@ -1,0 +1,19 @@
+{
+ "command": [
+  "scripts/run_dev.py",
+  "--out",
+  "results/baseline/run-1",
+  "--arms",
+  "none,discounted,single_step,heuristic",
+  "--strata",
+  "1-4,5-8,9-12,13-21",
+  "--per-stratum",
+  "8",
+  "--workers",
+  "12"
+ ],
+ "workers": 12,
+ "wall_seconds": 228.9,
+ "episodes": 384,
+ "upstream_commit": "9e7c90b2a858252f2783096a54b04eb7f837923b"
+}

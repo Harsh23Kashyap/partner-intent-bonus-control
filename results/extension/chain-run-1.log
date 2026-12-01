@@ -1,0 +1,76 @@
+chain: queued for prt heavy at 2026-11-30T23:55:49+0530
+.......................................                                  [100%]
+39 passed in 5.59s
+receipt: returncode=0 timed_out=False seconds=5.923
+30/1215 episodes, 33 s
+60/1215 episodes, 59 s
+90/1215 episodes, 81 s
+120/1215 episodes, 111 s
+150/1215 episodes, 132 s
+180/1215 episodes, 163 s
+210/1215 episodes, 185 s
+240/1215 episodes, 212 s
+270/1215 episodes, 240 s
+300/1215 episodes, 264 s
+330/1215 episodes, 290 s
+360/1215 episodes, 312 s
+390/1215 episodes, 333 s
+420/1215 episodes, 363 s
+450/1215 episodes, 385 s
+480/1215 episodes, 412 s
+510/1215 episodes, 432 s
+540/1215 episodes, 461 s
+570/1215 episodes, 488 s
+600/1215 episodes, 516 s
+630/1215 episodes, 546 s
+660/1215 episodes, 572 s
+690/1215 episodes, 606 s
+720/1215 episodes, 642 s
+750/1215 episodes, 663 s
+780/1215 episodes, 697 s
+810/1215 episodes, 722 s
+840/1215 episodes, 749 s
+870/1215 episodes, 772 s
+900/1215 episodes, 796 s
+930/1215 episodes, 821 s
+960/1215 episodes, 845 s
+990/1215 episodes, 863 s
+1020/1215 episodes, 884 s
+1050/1215 episodes, 906 s
+1080/1215 episodes, 934 s
+1110/1215 episodes, 954 s
+1140/1215 episodes, 992 s
+1170/1215 episodes, 1017 s
+1200/1215 episodes, 1058 s
+done: 1215 episodes, 0 failures, stopped_by=None
+receipt: returncode=0 timed_out=False seconds=1123.024
+{
+ "pairs_analysed": 405,
+ "primary_class": "inconclusive: interval too wide",
+ "reading": "inconclusive",
+ "primary": {
+  "endpoint": "C over B, ratio of geometric-mean steps",
+  "n_pairs": 405,
+  "ratio": 0.9311,
+  "ci95": [
+   0.8479,
+   1.0242
+  ],
+  "ci90": [
+   0.8606,
+   1.0092
+  ],
+  "p_signflip": 0.14389,
+  "sd_log_ratio": 0.9831,
+  "num_fewer": 221,
+  "num_more": 178,
+  "ties": 6,
+  "discordant_pairs": 399,
+  "ci95_excludes_1": false,
+  "class_pair_bootstrap": "inconclusive: interval too wide",
+  "class_cluster_bootstrap": "inconclusive: interval too wide",
+  "precision_target_met": true
+ }
+}
+receipt: returncode=0 timed_out=False seconds=0.608
+chain: exit=0 at 2026-12-01T01:22:00+0530

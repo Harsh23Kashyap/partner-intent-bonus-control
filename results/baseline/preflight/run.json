@@ -1,0 +1,19 @@
+{
+ "command": [
+  "scripts/run_dev.py",
+  "--out",
+  "results/baseline/preflight",
+  "--arms",
+  "none,discounted,single_step,self_plan,heuristic",
+  "--strata",
+  "5-8,9-12",
+  "--per-stratum",
+  "1",
+  "--workers",
+  "10"
+ ],
+ "workers": 10,
+ "wall_seconds": 21.4,
+ "episodes": 30,
+ "upstream_commit": "9e7c90b2a858252f2783096a54b04eb7f837923b"
+}

@@ -1,0 +1,24 @@
+{
+ "source": "results/baseline/run-1",
+ "pairs_oracle_ge5": 72,
+ "mean_log_ratio_B_over_A": 0.0822,
+ "ratio_B_over_A": 1.0856,
+ "sd_log_ratio": 0.9901,
+ "power_ci_excludes_1_by_n": {
+  "25": 0.0105,
+  "50": 0.0065,
+  "100": 0.001,
+  "200": 0.0005,
+  "400": 0.0005
+ },
+ "sims_per_n": 2000,
+ "pairs_for_90ci_within_0.95_1.05_if_true_ratio_1": 1115,
+ "mde_ratio_at_80pct_power_by_n": {
+  "25": 0.5744,
+  "50": 0.6757,
+  "100": 0.7579,
+  "200": 0.822,
+  "400": 0.8706
+ },
+ "method": "resample development pairs with replacement; normal-approximation 95% CI of the mean paired log ratio"
+}

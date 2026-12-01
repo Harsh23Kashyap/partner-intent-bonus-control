@@ -1,0 +1,13 @@
+{
+ "violations": [],
+ "incomplete": [
+  {
+   "id": "aria-prohibited-attr",
+   "nodes": 2
+  },
+  {
+   "id": "color-contrast",
+   "nodes": 19
+  }
+ ]
+}

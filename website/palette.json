@@ -1,0 +1,299 @@
+{
+ "scheme_note": "Light and dark schemes; every text, line and control pair the page declares.",
+ "pairs": [
+  {
+   "name": "light body text on page",
+   "fg": "#1c201d",
+   "bg": "#f3f4ef",
+   "kind": "text"
+  },
+  {
+   "name": "light body text on card",
+   "fg": "#1c201d",
+   "bg": "#fbfbf8",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text on page",
+   "fg": "#4a524c",
+   "bg": "#f3f4ef",
+   "kind": "text"
+  },
+  {
+   "name": "light secondary text on card",
+   "fg": "#4a524c",
+   "bg": "#fbfbf8",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on page",
+   "fg": "#5c645e",
+   "bg": "#f3f4ef",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on card",
+   "fg": "#5c645e",
+   "bg": "#fbfbf8",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on raised",
+   "fg": "#5c645e",
+   "bg": "#e8eae3",
+   "kind": "text"
+  },
+  {
+   "name": "light body text on raised",
+   "fg": "#1c201d",
+   "bg": "#e8eae3",
+   "kind": "text"
+  },
+  {
+   "name": "light accent text on page",
+   "fg": "#1d6b4f",
+   "bg": "#f3f4ef",
+   "kind": "text"
+  },
+  {
+   "name": "light accent text on card",
+   "fg": "#1d6b4f",
+   "bg": "#fbfbf8",
+   "kind": "text"
+  },
+  {
+   "name": "light text on accent button",
+   "fg": "#ffffff",
+   "bg": "#1d6b4f",
+   "kind": "text"
+  },
+  {
+   "name": "light player one walls on board",
+   "fg": "#285f93",
+   "bg": "#fbfbf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light player two walls on board",
+   "fg": "#8a5c0c",
+   "bg": "#fbfbf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light shared walls on board",
+   "fg": "#1c201d",
+   "bg": "#fbfbf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light player one label text on card",
+   "fg": "#285f93",
+   "bg": "#fbfbf8",
+   "kind": "text"
+  },
+  {
+   "name": "light player two label text on card",
+   "fg": "#8a5c0c",
+   "bg": "#fbfbf8",
+   "kind": "text"
+  },
+  {
+   "name": "light No-Intent mark on card",
+   "fg": "#6b736d",
+   "bg": "#fbfbf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light IntentMCTS mark on card",
+   "fg": "#343b36",
+   "bg": "#fbfbf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light control mark on card",
+   "fg": "#1d6b4f",
+   "bg": "#fbfbf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light tie margin band edge on card",
+   "fg": "#6b736d",
+   "bg": "#fbfbf8",
+   "kind": "ui"
+  },
+  {
+   "name": "light control border on page",
+   "fg": "#7a827c",
+   "bg": "#f3f4ef",
+   "kind": "ui"
+  },
+  {
+   "name": "light focus ring on page",
+   "fg": "#1d6b4f",
+   "bg": "#f3f4ef",
+   "kind": "ui"
+  },
+  {
+   "name": "light selected option text",
+   "fg": "#1c201d",
+   "bg": "#d6e8de",
+   "kind": "text"
+  },
+  {
+   "name": "dark body text on page",
+   "fg": "#e8ebe6",
+   "bg": "#111412",
+   "kind": "text"
+  },
+  {
+   "name": "dark body text on card",
+   "fg": "#e8ebe6",
+   "bg": "#181c19",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text on page",
+   "fg": "#b0b7b1",
+   "bg": "#111412",
+   "kind": "text"
+  },
+  {
+   "name": "dark secondary text on card",
+   "fg": "#b0b7b1",
+   "bg": "#181c19",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on page",
+   "fg": "#959d97",
+   "bg": "#111412",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on card",
+   "fg": "#959d97",
+   "bg": "#181c19",
+   "kind": "text"
+  },
+  {
+   "name": "dark muted text on raised",
+   "fg": "#959d97",
+   "bg": "#232824",
+   "kind": "text"
+  },
+  {
+   "name": "dark body text on raised",
+   "fg": "#e8ebe6",
+   "bg": "#232824",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text on page",
+   "fg": "#6cc69c",
+   "bg": "#111412",
+   "kind": "text"
+  },
+  {
+   "name": "dark accent text on card",
+   "fg": "#6cc69c",
+   "bg": "#181c19",
+   "kind": "text"
+  },
+  {
+   "name": "dark text on accent button",
+   "fg": "#111412",
+   "bg": "#6cc69c",
+   "kind": "text"
+  },
+  {
+   "name": "dark player one walls on board",
+   "fg": "#86b6e6",
+   "bg": "#181c19",
+   "kind": "ui"
+  },
+  {
+   "name": "dark player two walls on board",
+   "fg": "#d8b25e",
+   "bg": "#181c19",
+   "kind": "ui"
+  },
+  {
+   "name": "dark shared walls on board",
+   "fg": "#e8ebe6",
+   "bg": "#181c19",
+   "kind": "ui"
+  },
+  {
+   "name": "dark player one label text on card",
+   "fg": "#86b6e6",
+   "bg": "#181c19",
+   "kind": "text"
+  },
+  {
+   "name": "dark player two label text on card",
+   "fg": "#d8b25e",
+   "bg": "#181c19",
+   "kind": "text"
+  },
+  {
+   "name": "dark No-Intent mark on card",
+   "fg": "#959d97",
+   "bg": "#181c19",
+   "kind": "ui"
+  },
+  {
+   "name": "dark IntentMCTS mark on card",
+   "fg": "#cfd5d0",
+   "bg": "#181c19",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control mark on card",
+   "fg": "#6cc69c",
+   "bg": "#181c19",
+   "kind": "ui"
+  },
+  {
+   "name": "dark tie margin band edge on card",
+   "fg": "#959d97",
+   "bg": "#181c19",
+   "kind": "ui"
+  },
+  {
+   "name": "dark control border on page",
+   "fg": "#7d857f",
+   "bg": "#111412",
+   "kind": "ui"
+  },
+  {
+   "name": "dark focus ring on page",
+   "fg": "#6cc69c",
+   "bg": "#111412",
+   "kind": "ui"
+  },
+  {
+   "name": "dark selected option text",
+   "fg": "#e8ebe6",
+   "bg": "#1f3b2f",
+   "kind": "text"
+  },
+  {
+   "name": "light selected option meta text",
+   "fg": "#4a524c",
+   "bg": "#d6e8de",
+   "kind": "text"
+  },
+  {
+   "name": "dark selected option meta text",
+   "fg": "#b0b7b1",
+   "bg": "#1f3b2f",
+   "kind": "text"
+  },
+  {
+   "name": "light muted text on selected option",
+   "fg": "#5c645e",
+   "bg": "#d6e8de",
+   "kind": "text"
+  }
+ ]
+}

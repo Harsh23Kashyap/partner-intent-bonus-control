@@ -1,0 +1,17 @@
+{
+ "command": [
+  "scripts/run_eval.py",
+  "--out",
+  "results/rerun/rerun-1",
+  "--workers",
+  "10"
+ ],
+ "workers": 10,
+ "wall_seconds": 1432.4,
+ "episode_seconds": 13746.6,
+ "episodes": 1215,
+ "failures": 0,
+ "jobs_planned": 1215,
+ "stopped_by": null,
+ "upstream_commit": "9e7c90b2a858252f2783096a54b04eb7f837923b"
+}

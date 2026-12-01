@@ -1,0 +1,79 @@
+chain: queued for prt heavy at 2026-12-01T01:31:51+0530
+rerun: lock taken at 2026-12-01T01:34:36+0530, 10 workers
+.......................................                                  [100%]
+39 passed in 6.71s
+receipt: returncode=0 timed_out=False seconds=7.291
+30/1215 episodes, 39 s
+60/1215 episodes, 71 s
+90/1215 episodes, 93 s
+120/1215 episodes, 129 s
+150/1215 episodes, 159 s
+180/1215 episodes, 202 s
+210/1215 episodes, 230 s
+240/1215 episodes, 267 s
+270/1215 episodes, 313 s
+300/1215 episodes, 341 s
+330/1215 episodes, 376 s
+360/1215 episodes, 410 s
+390/1215 episodes, 438 s
+420/1215 episodes, 472 s
+450/1215 episodes, 505 s
+480/1215 episodes, 542 s
+510/1215 episodes, 565 s
+540/1215 episodes, 610 s
+570/1215 episodes, 641 s
+600/1215 episodes, 679 s
+630/1215 episodes, 718 s
+660/1215 episodes, 748 s
+690/1215 episodes, 790 s
+720/1215 episodes, 830 s
+750/1215 episodes, 859 s
+780/1215 episodes, 897 s
+810/1215 episodes, 930 s
+840/1215 episodes, 963 s
+870/1215 episodes, 989 s
+900/1215 episodes, 1014 s
+930/1215 episodes, 1044 s
+960/1215 episodes, 1079 s
+990/1215 episodes, 1108 s
+1020/1215 episodes, 1135 s
+1050/1215 episodes, 1168 s
+1080/1215 episodes, 1204 s
+1110/1215 episodes, 1234 s
+1140/1215 episodes, 1282 s
+1170/1215 episodes, 1315 s
+1200/1215 episodes, 1359 s
+done: 1215 episodes, 0 failures, stopped_by=None
+receipt: returncode=0 timed_out=False seconds=1433.384
+{
+ "pairs_analysed": 405,
+ "primary_class": "inconclusive: interval too wide",
+ "reading": "inconclusive",
+ "primary": {
+  "endpoint": "C over B, ratio of geometric-mean steps",
+  "n_pairs": 405,
+  "ratio": 0.9311,
+  "ci95": [
+   0.8479,
+   1.0242
+  ],
+  "ci90": [
+   0.8606,
+   1.0092
+  ],
+  "p_signflip": 0.14389,
+  "sd_log_ratio": 0.9831,
+  "num_fewer": 221,
+  "num_more": 178,
+  "ties": 6,
+  "discordant_pairs": 399,
+  "ci95_excludes_1": false,
+  "class_pair_bootstrap": "inconclusive: interval too wide",
+  "class_cluster_bootstrap": "inconclusive: interval too wide",
+  "precision_target_met": true
+ }
+}
+receipt: returncode=0 timed_out=False seconds=0.894
+rerun matched=True: 99 field groups compared, 0 differences
+rerun: exit=0 at 2026-12-01T01:58:39+0530
+chain: exit=0 at 2026-12-01T01:58:39+0530

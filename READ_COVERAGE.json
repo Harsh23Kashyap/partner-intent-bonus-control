@@ -1,0 +1,73 @@
+{
+  "paper": {
+    "title": "Human-Agent Coordination in Games under Incomplete Information via Multi-Step Intent",
+    "version": "arXiv 2410.18242v2 (17 Feb 2025), AAMAS 2025",
+    "url": "https://arxiv.org/abs/2410.18242v2",
+    "pdf_sha256": "d766f25f53cf0b16694d725c5e3fcdf31955e7975deea3ea6cee8e9bedcadadf",
+    "source_archive": "https://arxiv.org/e-print/2410.18242v2",
+    "source_archive_sha256": "1d4e5eb21cbc35fe9c11c20471512be852f40279657d93513f6c9628d2ee99b8",
+    "local_pdf": "private/papers/2410.18242v2.pdf",
+    "local_source": "private/papers/src-2410.18242v2/"
+  },
+  "pages_total": 9,
+  "pages_read": 9,
+  "pages_note": "Read from pdftotext -layout output (private/papers/2410.18242v2.txt) for all 9 pages; equations checked against sections/*.tex. The PDF has no appendix: sections/appendix.tex is in the source archive but main.tex never inputs it (it restates Theorem 1 and was read anyway).",
+  "figures_total": 4,
+  "tables_total": 2,
+  "algorithms_total": 2,
+  "figures_inspected": [
+    "Figure 1 (page 1): game frame at step 581 with both intents, and the belief heatmap over the partner's walls. Inspected on the rendered page private/papers/pages/p-1.png.",
+    "Figure 2 (page 6): box plots of log10 steps and log10 control switches by oracle episode length 1 to 21 for four methods. Inspected from the source figure PDFs main-log-steps-by-distance.pdf and main-log-switches-by-distance.pdf rendered at 110 dpi, with legend4.pdf for the color mapping (orange Multi-Step-Intent, blue Single-Step-Intent, yellow No-Intent, gray Shortest-Path-Heuristic).",
+    "Figure 3 (page 8): user-study box plots (median steps 104.50, 114.50, 103.00; median switches 38.50, 31.50, 26.50 for heuristic, single-step, multi-step), success-rate bars (38.89, 51.85, 57.41 percent) and the survey radar chart. Inspected on private/papers/pages/p-8.png.",
+    "Figure 4 (page 8): belief heatmaps at steps 0, 100, 250, 350 and 620 of one human-agent game. Inspected on private/papers/pages/p-8.png."
+  ],
+  "tables_read": [
+    "Table 1 (page 7): ablation over four bonus schemes, geometric mean and geometric SD of steps and switches.",
+    "Table 2 (page 7): share of each agent in each session position of the user study."
+  ],
+  "code": {
+    "repo": "https://github.com/vivianchen98/mhri_intent",
+    "commit": "9e7c90b2a858252f2783096a54b04eb7f837923b",
+    "commit_date": "2024-11-13",
+    "license": "MIT, Copyright (c) 2024 Vivian Chen (LICENSE, 21 lines, read)",
+    "local_clone": "private/src-clone/mhri_intent",
+    "files_read": [
+      {"path": "README.md", "lines": 51},
+      {"path": "pyproject.toml", "lines": 45},
+      {"path": "LICENSE", "lines": 21},
+      {"path": "scripts/config/mcts.yaml", "lines": 5},
+      {"path": "scripts/mcts.py", "lines": 180},
+      {"path": "scripts/shortest_path_heuristic.py", "lines": 136},
+      {"path": "src/mhri/algos/mcts_intent.py", "lines": 274},
+      {"path": "src/mhri/algos/transition_belief.py", "lines": 230},
+      {"path": "src/mhri/algos/shortest_path.py", "lines": 518},
+      {"path": "src/mhri/envs/__init__.py", "lines": 6},
+      {"path": "src/mhri/envs/gnomes_at_night.py", "lines": 559},
+      {"path": "src/mhri/envs/comm_signal.py", "lines": 143},
+      {"path": "src/mhri/envs/maze_layouts/swap_maze.py", "lines": 33},
+      {"path": "server/config/server.yaml", "lines": 15}
+    ],
+    "lines_read_total": 2216
+  },
+  "excluded": [
+    {"path": "server/1p_websockets_server.py", "reason": "User-study server (553 lines). The human study is out of scope because no participants are recruited."},
+    {"path": "client/", "reason": "User-study web pages (5 HTML files, 1,373 lines), a rules video and a placeholder image. Not on the simulation path."},
+    {"path": "scripts/user_logs_visualizer.py", "reason": "Replays user-study logs (194 lines). The logs are not in the repository."},
+    {"path": "src/mhri/utils/renderer.py", "reason": "Matplotlib rendering (363 lines). mcts.py renders only when render=True, which main() never sets."},
+    {"path": "src/mhri/utils/canvas_parser.py", "reason": "Parses user-study canvas input (52 lines). Not imported on the simulation path."},
+    {"path": "src/mhri/envs/maze_layouts/*.json", "reason": "31 layout data files. Parsed by a script for size, wall counts and keys, not read line by line: 0000 to 0017, diagonals, human and quadrants are 9 by 9; 0018 to 0027 are 12 by 12."},
+    {"path": ".gitignore", "reason": "Tooling file (168 lines), no bearing on the method."},
+    {"path": "private/papers/src-2410.18242v2/figures/ablation-log-*.pdf", "reason": "In the source archive but not included by any section file, so not part of the paper. Rendered to PNG, not inspected."}
+  ],
+  "open_questions": [
+    "Which three 9 by 9 mazes Section 5.2 used. The config default is maze 0000 and 21 layouts are 9 by 9.",
+    "The intent discount lambda = 0.9 (mcts_intent.py line 71) and the positive-evidence weight c+ = 3 (transition_belief.py line 99) appear only in the code. Section 4.1 does not give c+ or c-.",
+    "transition_belief.py computes c- as log(1 - (1 - theta)^3) / log(theta), which is eq. (5) with the roles of c+ and c- exchanged. Which form produced the reported results?",
+    "Table 1's first-step-only arm maps to intent_mode single_step_reward, which the assert at scripts/mcts.py line 125 rejects. How was that row run?",
+    "Section 4.2 ends by saying that changing gamma moves the decision boundary of eq. (14). The analysis fixes lambda < gamma, so lambda may be meant.",
+    "Section 5.2 gives success rates only as 88 percent (heuristic) and over 99 percent (MCTS methods), pooled over three mazes, with no per-maze split, seeds, intervals or tests.",
+    "Section 6 reports no statistical tests. The success rates 57.41, 51.85 and 38.89 percent equal 31, 28 and 21 of 54 games (18 participants times 3 configurations); the 18.52 and 5.56 percent gains are percentage points.",
+    "Table 2 shares (0.37, 0.32, 0.26, 0.42, 0.31) are not multiples of 1/18, the participant count given in Section 6.1.",
+    "The step limit for user-study games is not stated."
+  ]
+}

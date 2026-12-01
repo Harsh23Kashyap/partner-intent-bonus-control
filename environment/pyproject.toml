@@ -1,0 +1,15 @@
+[project]
+name = "coordination-baseline-env"
+version = "0.1.0"
+description = "Pinned runtime for the mhri_intent baseline and the self-plan control"
+requires-python = "==3.11.*"
+dependencies = [
+  "gymnasium==0.29.1",
+  "numpy==1.26.4",
+  "matplotlib==3.9.2",
+  "pytest==8.3.3",
+]
+
+[tool.uv]
+package = false
+no-build = true

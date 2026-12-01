@@ -1,0 +1,356 @@
+{
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Does IntentMCTS take fewer steps than No-Intent because of the partner's private wall information in its intent, or because any goal-directed path bonus helps a 100-iteration search?",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#Question",
+    "results/freeze.json"
+   ],
+   "display_values": [
+    "100"
+   ],
+   "use": [
+    "site",
+    "email"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The control keeps IntentMCTS's bonus, its strength and its recompute times, and swaps the partner's path for the receiver's own belief-conditioned path to the goal.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#Hypothesis",
+    "PROTOCOL.md#Control",
+    "results/freeze.json"
+   ],
+   "display_values": [],
+   "use": [
+    "site",
+    "email"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In simulation, on 405 of 17,519 evaluation-pool pairs, 1 trial each, on three 9 by 9 mazes that may not be the paper's, the control took 0.931 times IntentMCTS's steps (95 percent interval 0.848 to 1.024).",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/analysis-run-1.json#/primary/ratio",
+    "results/extension/analysis-run-1.json#/primary/ci95",
+    "results/extension/analysis-run-1.json#/pairs_analysed",
+    "results/eval-cohort.json#/pool_pairs",
+    "results/extension-run-1-validation.json#/recomputed/ratios/C_over_B",
+    "results/rerun.json#/matched"
+   ],
+   "display_values": [
+    "405",
+    "17,519",
+    "1",
+    "9",
+    "0.931",
+    "95",
+    "0.848",
+    "1.024"
+   ],
+   "use": [
+    "site",
+    "email"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "The 95 percent interval includes 1.00 and the 90 percent interval, 0.861 to 1.009, reaches below the tie margin of 0.90 to 1.11, so under the sealed decision table the result is inconclusive: it shows neither that the partner's information helps nor that the two arms tie.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/analysis-run-1.json#/primary_class",
+    "results/extension/analysis-run-1.json#/reading",
+    "results/extension/analysis-run-1.json#/primary/ci90",
+    "results/extension-run-1-validation.json#/recomputed/class",
+    "results/extension-run-1-validation.json#/recomputed/reading",
+    "PROTOCOL.md#Analysis plan"
+   ],
+   "display_values": [
+    "95",
+    "1.00",
+    "90",
+    "0.861",
+    "1.009",
+    "0.90",
+    "1.11"
+   ],
+   "use": [
+    "site",
+    "email"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Both bonus arms took fewer steps than No-Intent: IntentMCTS 0.877 times its steps (95 percent interval 0.794 to 0.969) and the control 0.816 times (0.743 to 0.900), each with a Holm-adjusted p below 0.05.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/analysis-run-1.json#/ratios/B_over_A",
+    "results/extension/analysis-run-1.json#/ratios/C_over_A",
+    "results/extension/analysis-run-1.json#/holm_p",
+    "results/extension/analysis-run-1.json#/beats_A_holm",
+    "results/extension-run-1-validation.json#/recomputed/holm_p"
+   ],
+   "display_values": [
+    "0.877",
+    "95",
+    "0.794",
+    "0.969",
+    "0.816",
+    "0.743",
+    "0.900",
+    "0.05"
+   ],
+   "use": [
+    "site",
+    "email"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Geometric-mean steps per episode: No-Intent 80.4, IntentMCTS 70.5, control 65.6.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/analysis-run-1.json#/by_arm/none/gmean_steps",
+    "results/extension/analysis-run-1.json#/by_arm/discounted/gmean_steps",
+    "results/extension/analysis-run-1.json#/by_arm/self_plan/gmean_steps",
+    "results/extension-run-1-validation.json#/recomputed/by_arm"
+   ],
+   "display_values": [
+    "80.4",
+    "70.5",
+    "65.6"
+   ],
+   "use": [
+    "site"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "Success within 1,000 steps: No-Intent 405 of 405, IntentMCTS 404 of 405, control 402 of 405.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/analysis-run-1.json#/by_arm/none/successes",
+    "results/extension/analysis-run-1.json#/by_arm/discounted/successes",
+    "results/extension/analysis-run-1.json#/by_arm/self_plan/successes",
+    "results/extension-run-1-validation.json#/recomputed/by_arm"
+   ],
+   "display_values": [
+    "1,000",
+    "405",
+    "404",
+    "402"
+   ],
+   "use": [
+    "site"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "Steps differed between the control and IntentMCTS on 399 of the 405 pairs: the control took fewer on 221 and more on 178.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/extension/analysis-run-1.json#/primary/discordant_pairs",
+    "results/extension/analysis-run-1.json#/primary/num_fewer",
+    "results/extension/analysis-run-1.json#/primary/num_more",
+    "results/extension-run-1-validation.json#/recomputed/discordant_pairs"
+   ],
+   "display_values": [
+    "399",
+    "405",
+    "221",
+    "178"
+   ],
+   "use": [
+    "site"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "Before the seal, on 288 development pairs kept out of the evaluation pool, IntentMCTS took 0.867 times No-Intent's steps (95 percent interval 0.772 to 0.973), the direction the paper reports.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/baseline/summary-run-2.json#/ratios/B_over_A_oracle_ge5",
+    "BASELINE_FIDELITY.md#Run 2",
+    "BASELINE_FIDELITY.md#Reported"
+   ],
+   "display_values": [
+    "288",
+    "0.867",
+    "95",
+    "0.772",
+    "0.973"
+   ],
+   "use": [
+    "site"
+   ],
+   "note": "The direction is read from the paper's Figure 2 (page 6); the ratio is ours and was not part of the clean rerun."
+  },
+  {
+   "id": "C10",
+   "text": "In the paper's Single-Step-Intent arm, the tie-breaker changed the chosen move 0 times in 10,379 steps that had an intent of two or more cells, on 96 development pairs.",
+   "label": "authored diagnostic",
+   "evidence": [
+    "results/baseline/summary-run-1.json#/tie_breaker",
+    "BASELINE_FIDELITY.md#Run 1"
+   ],
+   "display_values": [
+    "0",
+    "10,379",
+    "96"
+   ],
+   "use": [
+    "site"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "A separately written validator, importing none of the study's code, recomputed the cohort, seeds, ratios, intervals and class from the raw episode files: 59 of 59 checks passed and it rejected 10 of 10 planted corruptions.",
+   "label": "separately implemented local validation",
+   "evidence": [
+    "results/extension-run-1-validation.json#/passed",
+    "results/extension-run-1-validation.json#/checks",
+    "results/extension-run-1-validation.json#/corruption_tests",
+    "validate/validate_extension.py"
+   ],
+   "display_values": [
+    "59",
+    "10"
+   ],
+   "use": [
+    "site"
+   ],
+   "note": "Separate context, not independent replication; the validator had read the headline ratios before it was written."
+  },
+  {
+   "id": "C12",
+   "text": "A clean rerun in a fresh environment with caches disabled replayed all 1,215 episodes with identical outcomes and an identical analysis, timing fields aside.",
+   "label": "clean rerun",
+   "evidence": [
+    "results/rerun.json#/matched",
+    "results/rerun.json#/differences",
+    "results/rerun.json#/info/episodes",
+    "results/rerun.json#/excluded_fields"
+   ],
+   "display_values": [
+    "1,215"
+   ],
+   "use": [
+    "site"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "This is self-play in simulation with the released planner at 100 MCTS iterations per step, 1 trial per pair against the paper's 10; it says nothing about the paper's user study.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#Question",
+    "PROTOCOL.md#Methods",
+    "PROTOCOL.md#Unrun",
+    "results/extension/run-1/plan.json",
+    "GAP.md#Demonstrated"
+   ],
+   "display_values": [
+    "100",
+    "1",
+    "10"
+   ],
+   "use": [
+    "site",
+    "email"
+   ],
+   "note": "The paper's 10 trials per pair is read from the paper (Section 5, Figure 2)."
+  },
+  {
+   "id": "C14",
+   "text": "All three arms keep the paper's memory module, which learns about the partner's walls from its observed moves, so the comparison measures what the intent message adds beyond that belief.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#Methods",
+    "PROTOCOL.md#Control",
+    "GAP.md#Demonstrated"
+   ],
+   "display_values": [],
+   "use": [
+    "site"
+   ]
+  },
+  {
+   "id": "C15",
+   "text": "At 405 pairs a true tie would show as a tie with probability about 0.34, so an inconclusive result was the more likely outcome if the two arms were equal.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#Analysis plan"
+   ],
+   "display_values": [
+    "405",
+    "0.34"
+   ],
+   "use": [
+    "site"
+   ]
+  },
+  {
+   "id": "C16",
+   "text": "Not run: more than 1 trial per pair, other 9 by 9 mazes, other search budgets, and the per-switch measures the sealed code does not log.",
+   "label": "unrun",
+   "evidence": [
+    "PROTOCOL.md#Unrun",
+    "FINDINGS.md#Unrun"
+   ],
+   "display_values": [
+    "1",
+    "9"
+   ],
+   "use": [
+    "site"
+   ]
+  },
+  {
+   "id": "C17",
+   "text": "On this laptop the control cost 0.0843 s per real step, against 0.0927 s for IntentMCTS and 0.1005 s for No-Intent.",
+   "label": "actual local execution",
+   "evidence": [
+    "results/extension/analysis-run-1.json#/by_arm/self_plan/seconds_per_step",
+    "results/extension/analysis-run-1.json#/by_arm/discounted/seconds_per_step",
+    "results/extension/analysis-run-1.json#/by_arm/none/seconds_per_step"
+   ],
+   "display_values": [
+    "0.0843",
+    "0.0927",
+    "0.1005"
+   ],
+   "use": [
+    "site"
+   ],
+   "note": "Timing fields are excluded from the rerun comparison and depend on machine load."
+  },
+  {
+   "id": "C18",
+   "text": "The 405 pairs follow the sealed cohort rule: pool pairs with an oracle length of 5 or more, 45 per maze and length band, picked by a hash of maze, start and goal before the evaluation run.",
+   "label": "locally frozen",
+   "evidence": [
+    "PROTOCOL.md#Evaluation cohort",
+    "results/freeze.json",
+    "results/eval-cohort.json#/per_cell",
+    "results/eval-cohort.json#/eligible_by_cell",
+    "results/extension-run-1-validation.json#/checks/14",
+    "results/extension-run-1-validation.json#/checks/17"
+   ],
+   "display_values": [
+    "405",
+    "5",
+    "45"
+   ],
+   "use": [
+    "site",
+    "email"
+   ],
+   "note": "The validator recomputed the eligible pairs per maze and band and the 45 smallest eval-pick hashes per cell (checks 14 and 17 of the validation record)."
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "slug": "coordination-under-incomplete-information",
+ "institution": "The University of Texas at Austin",
+ "area": "multi-agent planning and human-agent coordination",
+ "accent": "#1d6b4f",
+ "type_pairing": "Bricolage Grotesque headings / IBM Plex Sans text",
+ "archetype": "split first screen with a saved game-board example, then a board inspector",
+ "signature": "two-ink maze board: each player's private walls in its own ink, shared walls in body ink, with a side switch",
+ "motion": "user-started finite playback of the pair strip in sealed play order; no entrance motion"
+}

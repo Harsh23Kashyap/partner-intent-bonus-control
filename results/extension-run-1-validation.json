@@ -1,0 +1,587 @@
+{
+ "validator": "validate/validate_extension.py",
+ "label": "separately implemented local validation",
+ "inputs": {
+  "PROTOCOL.md": "bf067e8361f33ee5766f97779bc4c92f0536a5bd2607e01fb58e67ff21988f64",
+  "results/eval-cohort.json": "ee60c78973fa8d4771c2ebeff3519939251998d4f884830b8aa4fd31686a3848",
+  "results/extension/README.md": "563a67eaa31ce1773fdaf878e39940ccc51fad56e95a6ed5ee082d2b7ce1f87a",
+  "results/extension/analysis-run-1.json": "2d6b05f09ee6ecc64cf31a47f3e59240c251dac51facfcadef8312ca5f3bff84",
+  "results/extension/run-1/episodes.jsonl": "a2031d978efd377e5e26596f1f13fa3414b616130ce85e3bdc617506be89014e",
+  "results/extension/run-1/failures.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "results/extension/run-1/plan.json": "abbe199ce659c86675643b953ad9482fb4a7ee5480963d8180261a7e0d822ea4",
+  "results/extension/run-1/run.json": "a47745e1a1423b82a007577dcf1aea6675afac94e2bfc5541376948a785b2638",
+  "results/freeze.json": "31204090ae5d0efb30bb25f3f3317a45e1c4a331ee596434c461674cf512f770"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "upstream checkout matches environment/upstream-inputs.json",
+   "ok": true,
+   "detail": "13 files at 9e7c90b"
+  },
+  {
+   "name": "seal: every sealed file matches results/freeze.json",
+   "ok": true,
+   "detail": "20 files"
+  },
+  {
+   "name": "plan cohort_sha256 equals sha256 of results/eval-cohort.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "plan seal_sha256 equals sha256 of results/freeze.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "analysis input hashes match the run files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "README sha256 table matches the files",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt tests: return code 0, no timeout, sealed inputs as sealed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt run: return code 0, no timeout, sealed inputs as sealed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "receipt analysis: return code 0, no timeout, sealed inputs as sealed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "19,440 ordered pairs on three 9 by 9 mazes",
+   "ok": true,
+   "detail": "19440"
+  },
+  {
+   "name": "development split is 1,917 pairs (bucket 0)",
+   "ok": true,
+   "detail": "1917"
+  },
+  {
+   "name": "the 4 exposed pairs sit outside bucket 0",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "pool is 17,519 pairs and equals the cohort file",
+   "ok": true,
+   "detail": "17519 recomputed, 17519 in file"
+  },
+  {
+   "name": "upstream shortest_path_with_turns equals an independent search on every pool pair",
+   "ok": true,
+   "detail": "0 differ"
+  },
+  {
+   "name": "eligible pairs per maze and band equal the cohort file",
+   "ok": true,
+   "detail": "{\"0000|0\": 1446, \"0000|1\": 1785, \"0000|2\": 1672, \"0001|0\": 1956, \"0001|1\": 1887, \"0001|2\": 1031, \"0002|0\": 1657, \"0002|1\": 1830, \"0002|2\": 1483}"
+  },
+  {
+   "name": "plan order equals the sealed cohort order",
+   "ok": true,
+   "detail": "405 plan, 405 sealed"
+  },
+  {
+   "name": "no development or exposed pair in the plan",
+   "ok": true,
+   "detail": "dev [], exposed []"
+  },
+  {
+   "name": "plan order is the top 45 by eval-pick hash per cell, round robin by rank (maze, then band)",
+   "ok": true,
+   "detail": "0 positions differ"
+  },
+  {
+   "name": "the first 9k pairs hold k pairs per cell (k = 1, 10, 45)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "oracle and band fields recompute",
+   "ok": true,
+   "detail": "0 wrong"
+  },
+  {
+   "name": "index fields run 0 to 404 in order",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "seeds recompute from eval-seed (first 8 bytes of the digest, mod 2^31 - 1)",
+   "ok": true,
+   "detail": "0 wrong; the whole-digest reading of PROTOCOL.md matches 0 of 405"
+  },
+  {
+   "name": "plan arms are none, discounted, self_plan with 405 pairs, 1,215 jobs, no limit",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "plan budget guards equal the protocol",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "episodes: one line per planned (pair, arm), no duplicates or extras",
+   "ok": true,
+   "detail": "1215 lines, 0 missing, 0 duplicated, 0 extra"
+  },
+  {
+   "name": "every episode carries its pair's maze, start, goal and seed",
+   "ok": true,
+   "detail": "0 wrong"
+  },
+  {
+   "name": "step counts within 1 to 1,000, failed episodes capped at 1,000, attempts 1 or 2",
+   "ok": true,
+   "detail": "0 bad: []"
+  },
+  {
+   "name": "failures.jsonl empty and run.json counts agree",
+   "ok": true,
+   "detail": "run.json 1215 episodes, 0 failures; files 1215, 0"
+  },
+  {
+   "name": "run.json episode_seconds equals the sum over episodes",
+   "ok": true,
+   "detail": "12842.2 summed, 12842.2 recorded"
+  },
+  {
+   "name": "stopped_by agrees with the budget guards",
+   "ok": true,
+   "detail": "stopped_by None, 12842.2 of 14400.0 s, 1122.5 of 2400.0 s wall"
+  },
+  {
+   "name": "pairs analysed (longest complete prefix) and failures match the report",
+   "ok": true,
+   "detail": "405 recomputed, 405 reported"
+  },
+  {
+   "name": "identity: primary block equals ratios/C_over_B",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "C_over_B: ratio recomputes",
+   "ok": true,
+   "detail": "0.931088 vs 0.9311"
+  },
+  {
+   "name": "C_over_B: counts recompute (pairs, fewer, more, ties)",
+   "ok": true,
+   "detail": "[405, 221, 178, 6] vs [405, 221, 178, 6]"
+  },
+  {
+   "name": "C_over_B: SD of the paired log ratio recomputes",
+   "ok": true,
+   "detail": "0.983128 (ddof 1), 0.981913 (ddof 0) vs 0.9831; matches ['sd_ddof1']"
+  },
+  {
+   "name": "C_over_B: stratified pair bootstrap intervals within 0.01",
+   "ok": true,
+   "detail": "95% [0.8475, 1.0247] vs [0.8479, 1.0242]; 90% [0.8613, 1.0095] vs [0.8606, 1.0092]"
+  },
+  {
+   "name": "C_over_B: cluster bootstrap intervals within 0.01",
+   "ok": true,
+   "detail": "95% [0.8457, 1.0266] vs [0.8448, 1.0268]; 90% [0.8589, 1.0096] vs [0.8576, 1.0107]"
+  },
+  {
+   "name": "C_over_B: sign-flip p within 0.01",
+   "ok": true,
+   "detail": "0.14484 vs 0.14389"
+  },
+  {
+   "name": "B_over_A: ratio recomputes",
+   "ok": true,
+   "detail": "0.876645 vs 0.8766"
+  },
+  {
+   "name": "B_over_A: counts recompute (pairs, fewer, more, ties)",
+   "ok": true,
+   "detail": "[405, 220, 177, 8] vs [405, 220, 177, 8]"
+  },
+  {
+   "name": "B_over_A: SD of the paired log ratio recomputes",
+   "ok": true,
+   "detail": "1.025784 (ddof 1), 1.024517 (ddof 0) vs 1.0258; matches ['sd_ddof1']"
+  },
+  {
+   "name": "B_over_A: stratified pair bootstrap intervals within 0.01",
+   "ok": true,
+   "detail": "95% [0.7931, 0.9658] vs [0.7942, 0.9694]; 90% [0.8052, 0.9525] vs [0.8074, 0.9544]"
+  },
+  {
+   "name": "B_over_A: cluster bootstrap intervals within 0.01",
+   "ok": true,
+   "detail": "95% [0.7877, 0.9704] vs [0.7921, 0.9717]; 90% [0.8016, 0.9545] vs [0.8052, 0.9566]"
+  },
+  {
+   "name": "B_over_A: sign-flip p within 0.01",
+   "ok": true,
+   "detail": "0.00995 vs 0.00945"
+  },
+  {
+   "name": "C_over_A: ratio recomputes",
+   "ok": true,
+   "detail": "0.816234 vs 0.8162"
+  },
+  {
+   "name": "C_over_A: counts recompute (pairs, fewer, more, ties)",
+   "ok": true,
+   "detail": "[405, 237, 162, 6] vs [405, 237, 162, 6]"
+  },
+  {
+   "name": "C_over_A: SD of the paired log ratio recomputes",
+   "ok": true,
+   "detail": "1.014441 (ddof 1), 1.013188 (ddof 0) vs 1.0144; matches ['sd_ddof1']"
+  },
+  {
+   "name": "C_over_A: stratified pair bootstrap intervals within 0.01",
+   "ok": true,
+   "detail": "95% [0.7423, 0.8987] vs [0.7426, 0.9]; 90% [0.753, 0.8867] vs [0.7531, 0.8859]"
+  },
+  {
+   "name": "C_over_A: cluster bootstrap intervals within 0.01",
+   "ok": true,
+   "detail": "95% [0.7399, 0.9] vs [0.7398, 0.9002]; 90% [0.7509, 0.8849] vs [0.7516, 0.8865]"
+  },
+  {
+   "name": "C_over_A: sign-flip p within 0.01",
+   "ok": true,
+   "detail": "0.00010 vs 0.0001"
+  },
+  {
+   "name": "identity: C/A equals C/B times B/A",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Holm-adjusted p within 0.01 and beats-A decisions equal",
+   "ok": true,
+   "detail": "{'C_over_A': 0.0002, 'B_over_A': 0.00995} vs {'C_over_A': 0.0002, 'B_over_A': 0.00945}; beats {'C_over_A': True, 'B_over_A': True}"
+  },
+  {
+   "name": "discordant pairs recompute",
+   "ok": true,
+   "detail": "399 vs 399"
+  },
+  {
+   "name": "class from the decision table equals the report (pair and cluster bootstrap)",
+   "ok": true,
+   "detail": "pair 'inconclusive: interval too wide', cluster 'inconclusive: interval too wide' vs 'inconclusive: interval too wide', 'inconclusive: interval too wide'"
+  },
+  {
+   "name": "reading equals the report",
+   "ok": true,
+   "detail": "'inconclusive' vs 'inconclusive'"
+  },
+  {
+   "name": "ci95_excludes_1 and precision target recompute",
+   "ok": true,
+   "detail": "span 1.2092"
+  },
+  {
+   "name": "R by band, by maze and leaving one maze out recompute",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "by-arm geometric means, successes and costs recompute",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "success discordance C vs B recomputes; McNemar skipped under 10",
+   "ok": true,
+   "detail": "C only 1, B only 3"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: two pairs swapped in the play order, episodes relabelled to match",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "analysis input hashes match the run files",
+    "README sha256 table matches the files",
+    "plan order equals the sealed cohort order",
+    "plan order is the top 45 by eval-pick hash per cell, round robin by rank (maze, then band)"
+   ]
+  },
+  {
+   "name": "reorder: two self_plan results attached to each other's pairs",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "analysis input hashes match the run files",
+    "README sha256 table matches the files",
+    "every episode carries its pair's maze, start, goal and seed",
+    "C_over_B: counts recompute (pairs, fewer, more, ties)",
+    "C_over_B: SD of the paired log ratio recomputes",
+    "C_over_A: counts recompute (pairs, fewer, more, ties)",
+    "C_over_A: SD of the paired log ratio recomputes",
+    "R by band, by maze and leaving one maze out recompute"
+   ]
+  },
+  {
+   "name": "score change: one B step count raised by 25",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "analysis input hashes match the run files",
+    "README sha256 table matches the files",
+    "C_over_B: ratio recomputes",
+    "C_over_B: SD of the paired log ratio recomputes",
+    "B_over_A: ratio recomputes",
+    "B_over_A: counts recompute (pairs, fewer, more, ties)",
+    "B_over_A: SD of the paired log ratio recomputes",
+    "R by band, by maze and leaving one maze out recompute",
+    "by-arm geometric means, successes and costs recompute"
+   ]
+  },
+  {
+   "name": "label flip: B and C arm labels swapped on 20 pairs",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "analysis input hashes match the run files",
+    "README sha256 table matches the files",
+    "C_over_B: ratio recomputes",
+    "C_over_B: SD of the paired log ratio recomputes",
+    "C_over_B: sign-flip p within 0.01",
+    "B_over_A: ratio recomputes",
+    "B_over_A: counts recompute (pairs, fewer, more, ties)",
+    "B_over_A: SD of the paired log ratio recomputes",
+    "C_over_A: ratio recomputes",
+    "C_over_A: counts recompute (pairs, fewer, more, ties)",
+    "C_over_A: SD of the paired log ratio recomputes",
+    "R by band, by maze and leaving one maze out recompute",
+    "by-arm geometric means, successes and costs recompute"
+   ]
+  },
+  {
+   "name": "label flip: success set false on a finished episode",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "analysis input hashes match the run files",
+    "README sha256 table matches the files",
+    "step counts within 1 to 1,000, failed episodes capped at 1,000, attempts 1 or 2",
+    "by-arm geometric means, successes and costs recompute",
+    "success discordance C vs B recomputes; McNemar skipped under 10"
+   ]
+  },
+  {
+   "name": "membership change: development pair put in place of a cohort pair",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "analysis input hashes match the run files",
+    "README sha256 table matches the files",
+    "plan order equals the sealed cohort order",
+    "no development or exposed pair in the plan",
+    "plan order is the top 45 by eval-pick hash per cell, round robin by rank (maze, then band)",
+    "oracle and band fields recompute"
+   ]
+  },
+  {
+   "name": "membership change: eligible pool pair outside the top 45 put in",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "analysis input hashes match the run files",
+    "README sha256 table matches the files",
+    "plan order equals the sealed cohort order",
+    "plan order is the top 45 by eval-pick hash per cell, round robin by rank (maze, then band)"
+   ]
+  },
+  {
+   "name": "missing arm: one self_plan episode deleted",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "analysis input hashes match the run files",
+    "README sha256 table matches the files",
+    "episodes: one line per planned (pair, arm), no duplicates or extras",
+    "failures.jsonl empty and run.json counts agree",
+    "run.json episode_seconds equals the sum over episodes",
+    "pairs analysed (longest complete prefix) and failures match the report",
+    "C_over_B: ratio recomputes",
+    "C_over_B: counts recompute (pairs, fewer, more, ties)",
+    "C_over_B: SD of the paired log ratio recomputes",
+    "B_over_A: counts recompute (pairs, fewer, more, ties)",
+    "C_over_A: ratio recomputes",
+    "C_over_A: counts recompute (pairs, fewer, more, ties)",
+    "C_over_A: SD of the paired log ratio recomputes",
+    "discordant pairs recompute",
+    "R by band, by maze and leaving one maze out recompute",
+    "by-arm geometric means, successes and costs recompute"
+   ]
+  },
+  {
+   "name": "changed seed: one pair's seed edited in the plan and its episodes",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "analysis input hashes match the run files",
+    "README sha256 table matches the files",
+    "plan order equals the sealed cohort order",
+    "seeds recompute from eval-seed (first 8 bytes of the digest, mod 2^31 - 1)"
+   ]
+  },
+  {
+   "name": "reported value changed: primary ratio lowered by 0.01 in the analysis file",
+   "rejected": true,
+   "rejected_without_hash_checks": true,
+   "failed_checks": [
+    "README sha256 table matches the files",
+    "C_over_B: ratio recomputes"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.931088,
+  "pairs_analysed": 405,
+  "discordant_pairs": 399,
+  "class": "inconclusive: interval too wide",
+  "reading": "inconclusive",
+  "holm_p": {
+   "C_over_A": 0.0002,
+   "B_over_A": 0.00995
+  },
+  "ratios": {
+   "C_over_B": {
+    "n_pairs": 405,
+    "ratio": 0.931088,
+    "ci95": [
+     0.8475,
+     1.0247
+    ],
+    "ci90": [
+     0.8613,
+     1.0095
+    ],
+    "cluster_ci95": [
+     0.8457,
+     1.0266
+    ],
+    "cluster_ci90": [
+     0.8589,
+     1.0096
+    ],
+    "p_signflip": 0.144843,
+    "sd_ddof1": 0.983128,
+    "sd_ddof0": 0.981913,
+    "num_fewer": 221,
+    "num_more": 178,
+    "ties": 6
+   },
+   "B_over_A": {
+    "n_pairs": 405,
+    "ratio": 0.876645,
+    "ci95": [
+     0.7931,
+     0.9658
+    ],
+    "ci90": [
+     0.8052,
+     0.9525
+    ],
+    "cluster_ci95": [
+     0.7877,
+     0.9704
+    ],
+    "cluster_ci90": [
+     0.8016,
+     0.9545
+    ],
+    "p_signflip": 0.00995,
+    "sd_ddof1": 1.025784,
+    "sd_ddof0": 1.024517,
+    "num_fewer": 220,
+    "num_more": 177,
+    "ties": 8
+   },
+   "C_over_A": {
+    "n_pairs": 405,
+    "ratio": 0.816234,
+    "ci95": [
+     0.7423,
+     0.8987
+    ],
+    "ci90": [
+     0.753,
+     0.8867
+    ],
+    "cluster_ci95": [
+     0.7399,
+     0.9
+    ],
+    "cluster_ci90": [
+     0.7509,
+     0.8849
+    ],
+    "p_signflip": 0.0001,
+    "sd_ddof1": 1.014441,
+    "sd_ddof0": 1.013188,
+    "num_fewer": 237,
+    "num_more": 162,
+    "ties": 6
+   }
+  },
+  "by_arm": {
+   "none": {
+    "gmean_steps": 80.4262,
+    "gmean_switches_plus_1": 31.1551,
+    "successes": 405,
+    "n": 405,
+    "seconds_total": 5013.951,
+    "seconds_per_step": 0.1005
+   },
+   "discounted": {
+    "gmean_steps": 70.5053,
+    "gmean_switches_plus_1": 26.0192,
+    "successes": 404,
+    "n": 405,
+    "seconds_total": 4116.168,
+    "seconds_per_step": 0.0927
+   },
+   "self_plan": {
+    "gmean_steps": 65.6466,
+    "gmean_switches_plus_1": 23.7167,
+    "successes": 402,
+    "n": 405,
+    "seconds_total": 3712.079,
+    "seconds_per_step": 0.0843
+   }
+  },
+  "success_C_only": 1,
+  "success_B_only": 3,
+  "bootstrap_seed": 4242
+ },
+ "upstream": {
+  "checkout": "private/src-clone/mhri_intent",
+  "commit": "9e7c90b2a858252f2783096a54b04eb7f837923b"
+ },
+ "notes": [
+  "PROTOCOL.md does not spell the split-bucket string. The validator takes 'split|maze|r,c|r,c' and the first-8-bytes reading from the definition lines of src/coordexp/cohort.py, read as text and not imported.",
+  "PROTOCOL.md gives the seed as sha256(...) mod 2^31 minus 1. The sealed seeds equal the first 8 bytes of the digest, big-endian, mod 2^31 - 1; the whole-digest reading matches 0 of 405. A wording gap, not a data fault.",
+  "Oracle length is taken as moves plus control switches with player 0 moving first, the cost that upstream shortest_path_with_turns minimises. PROTOCOL.md does not define it; all 405 sealed oracle values and the 9 eligible-pair counts recompute under it.",
+  "Not blind: the writer of this validator had read the stage 9 notes, which quote the headline ratios, before writing it. Every value is recomputed from the raw files first and compared with analysis-run-1.json after.",
+  "Bootstrap and sign-flip use seed 4242, not the producer's seeds, so interval and p agreement is a Monte Carlo check within the protocol's 0.01, and exact agreement is not expected."
+ ]
+}

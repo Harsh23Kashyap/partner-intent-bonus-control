@@ -1,0 +1,20 @@
+{
+ "repo": "https://github.com/vivianchen98/mhri_intent",
+ "commit": "9e7c90b2a858252f2783096a54b04eb7f837923b",
+ "worktree_clean": true,
+ "files": {
+  "LICENSE": "8b98f44540cb429f4dbd8ddd6e1367149a5668c06bb0764f120b9f1d4520462c",
+  "pyproject.toml": "fcd952cd4d02618420f6f5888aa6aba841afc19640b9c676332168fab59e161c",
+  "scripts/mcts.py": "971b567d93155a2c30f3735d9c6fc279d7e2901a889186c1e96146139300de09",
+  "scripts/shortest_path_heuristic.py": "d12cf643b492bd4649010fdd0fce136d0807e90309f1b3176336916bfbd17b80",
+  "src/mhri/envs/__init__.py": "d2038e8a9247d61b492c4b97b636e727e01b26b2072b23499a6a29adac654e2a",
+  "src/mhri/envs/gnomes_at_night.py": "2baa2b052cb62ffa5e6185eb89f16c0ebb09ac7f6cf74d7c9938180b013e3d9e",
+  "src/mhri/envs/comm_signal.py": "13c76a1e4e53a56d70d775f6a2375f76b271bee2e9e0e4d1a747a48165f25612",
+  "src/mhri/algos/mcts_intent.py": "d7d5dee9ee3272409201e39fdafaa2dbe927a35a16826ea64460385c2607c9f3",
+  "src/mhri/algos/transition_belief.py": "24e2b3e83231c027abf1d235d7a8d2a9fee77c3379cf1dc6ba0aec8f02fd10cd",
+  "src/mhri/algos/shortest_path.py": "f0429226218ab480634a39df9773007b2bf160065b8eaa4e46de41b6d81a234a",
+  "src/mhri/envs/maze_layouts/0000.json": "5b30ae7ccb2c410d4f2a0fa63e9faeb83350b02999e16258df300d5207202161",
+  "src/mhri/envs/maze_layouts/0001.json": "2f7197d0abffb4b95a4b7e7f5b7dce52686fd9aa05fa6ae32837fbef66be5e8f",
+  "src/mhri/envs/maze_layouts/0002.json": "c6f7a20c1afa7ebb0013d29b9c8608fd15490d7fba020acab6044278fb78512b"
+ }
+}

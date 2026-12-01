@@ -1,0 +1,384 @@
+{
+ "generated_at": "2026-12-01T01:13:50.951Z",
+ "runner": "tools/layout_check.mjs",
+ "dist": "website/dist",
+ "views": [
+  {
+   "name": "phone",
+   "width": 390,
+   "height": 844,
+   "text": 100
+  },
+  {
+   "name": "tablet",
+   "width": 768,
+   "height": 1024,
+   "text": 100
+  },
+  {
+   "name": "desktop",
+   "width": 1440,
+   "height": 900,
+   "text": 100
+  },
+  {
+   "name": "tablet-text-200",
+   "width": 768,
+   "height": 1024,
+   "text": 200
+  },
+  {
+   "name": "phone-text-250",
+   "width": 390,
+   "height": 844,
+   "text": 250
+  }
+ ],
+ "band_px": 4096,
+ "captures": {
+  "tablet-text-200": {
+   "height": 22497,
+   "bands": [
+    {
+     "file": "layout/bands/tablet-text-200-01.png",
+     "top": 0,
+     "sha256": "236ea54fb5cc4148ccacd3a90165f27221de15c04c82cc4a3e0ae02802c5f8b5"
+    },
+    {
+     "file": "layout/bands/tablet-text-200-02.png",
+     "top": 4096,
+     "sha256": "184b36290ccf23730508d1f134215d90d063f6dab7a34e74ea96f82e31027531"
+    },
+    {
+     "file": "layout/bands/tablet-text-200-03.png",
+     "top": 8192,
+     "sha256": "95d40ea577c1b4680ea0e5f194f6e6ec0ea6ed8b0f0c096bd56e964975a50352"
+    },
+    {
+     "file": "layout/bands/tablet-text-200-04.png",
+     "top": 12288,
+     "sha256": "b6247745f9df6f9f0f9842c24b85944700db8564900cb55889fe2f6c2217301e"
+    },
+    {
+     "file": "layout/bands/tablet-text-200-05.png",
+     "top": 16384,
+     "sha256": "ac35db372fcaba842085b7630f95bb7c4cd132b6ff2742a728e38fe10668aff2"
+    },
+    {
+     "file": "layout/bands/tablet-text-200-06.png",
+     "top": 18401,
+     "sha256": "9c1508c5cb52ee6d69c0c3daa7ee6beb8cb05b283d7dc5506456d1e990e7e44c"
+    }
+   ]
+  },
+  "phone-text-250": {
+   "height": 57345,
+   "bands": [
+    {
+     "file": "layout/bands/phone-text-250-01.png",
+     "top": 0,
+     "sha256": "1d5016ab96f993b778237cb7c7e2d4b05c9b34da9f4710926344f0cc880d4303"
+    },
+    {
+     "file": "layout/bands/phone-text-250-02.png",
+     "top": 4096,
+     "sha256": "8b42cd8606d7d3656f00101a587e36d6fa9e90db1ca089cfa8f6480de155daa3"
+    },
+    {
+     "file": "layout/bands/phone-text-250-03.png",
+     "top": 8192,
+     "sha256": "34c520f6e15baf83876ed247f9548c8bed58686870d9ba4595d20776b0ccad09"
+    },
+    {
+     "file": "layout/bands/phone-text-250-04.png",
+     "top": 12288,
+     "sha256": "b5cdf34287680163e72f5666183312dac384f48f8a1ab5498a20c90a564f7589"
+    },
+    {
+     "file": "layout/bands/phone-text-250-05.png",
+     "top": 16384,
+     "sha256": "16be38f07e8f9c872166439493d2c95112684679cd10ac855914deb2664e40ab"
+    },
+    {
+     "file": "layout/bands/phone-text-250-06.png",
+     "top": 20480,
+     "sha256": "65afffd19c38e81b895ea86c8e6089b8c2d46ea9c054c3a770b85c3953759b8e"
+    },
+    {
+     "file": "layout/bands/phone-text-250-07.png",
+     "top": 24576,
+     "sha256": "dfaaf510d7503030c40dd0eba980a13604d1eb3c439a73db0ca45c99969fdf2c"
+    },
+    {
+     "file": "layout/bands/phone-text-250-08.png",
+     "top": 28672,
+     "sha256": "f2c3350cdd9d5e0ba278907359c17297cf1efd3f9a5366293d0f0283e501a74c"
+    },
+    {
+     "file": "layout/bands/phone-text-250-09.png",
+     "top": 32768,
+     "sha256": "dd998df0874a869ffdd2aca624fda36c74c3cca619a683745824e5dbd06638cc"
+    },
+    {
+     "file": "layout/bands/phone-text-250-10.png",
+     "top": 36864,
+     "sha256": "2c8c29c2cf34bccf9c0c983effd087a0cd0dce23978b5995d851fc5769880ec9"
+    },
+    {
+     "file": "layout/bands/phone-text-250-11.png",
+     "top": 40960,
+     "sha256": "02d6060b479bce76892068cc2835cefa49001f46c00fda9a630ba1b41228e918"
+    },
+    {
+     "file": "layout/bands/phone-text-250-12.png",
+     "top": 45056,
+     "sha256": "bee1f6097d8c451004d7ff95f879a6b92c09bacf9111311a80252180f802558c"
+    },
+    {
+     "file": "layout/bands/phone-text-250-13.png",
+     "top": 49152,
+     "sha256": "19486f9347e784be41c26b27366fb852e8deae9be3ef7218ac581c5791442d4f"
+    },
+    {
+     "file": "layout/bands/phone-text-250-14.png",
+     "top": 53248,
+     "sha256": "06e6144860f3e55ef65e5b8c1bda571dde8026406f82f159d86d427b32e76380"
+    },
+    {
+     "file": "layout/bands/phone-text-250-15.png",
+     "top": 53249,
+     "sha256": "3c8d02001c1448ddb6b62342d234371dd1ea0779e5d2b6e59782e302020c64fa"
+    }
+   ]
+  }
+ },
+ "checks": [
+  {
+   "name": "phone: chart labels clear of each other and of chart lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone: no word broken inside the word (main, footer)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone: no scroll region hides content sideways",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone: nothing runs past its card's padding edge",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone: the arm bars of each pair share one length",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone: skip link hidden until focused",
+   "ok": true,
+   "detail": "bottom -8.0 px"
+  },
+  {
+   "name": "phone: skip link fully visible on focus",
+   "ok": true,
+   "detail": "{\"top\":8,\"bottom\":61.1875,\"left\":8,\"right\":156.875}"
+  },
+  {
+   "name": "tablet: chart labels clear of each other and of chart lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: no word broken inside the word (main, footer)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: no scroll region hides content sideways",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: nothing runs past its card's padding edge",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: the arm bars of each pair share one length",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet: skip link hidden until focused",
+   "ok": true,
+   "detail": "bottom -8.0 px"
+  },
+  {
+   "name": "tablet: skip link fully visible on focus",
+   "ok": true,
+   "detail": "{\"top\":8,\"bottom\":61.1875,\"left\":8,\"right\":156.875}"
+  },
+  {
+   "name": "desktop: chart labels clear of each other and of chart lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop: no word broken inside the word (main, footer)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop: no scroll region hides content sideways",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop: nothing runs past its card's padding edge",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop: the arm bars of each pair share one length",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desktop: skip link hidden until focused",
+   "ok": true,
+   "detail": "bottom -8.0 px"
+  },
+  {
+   "name": "desktop: skip link fully visible on focus",
+   "ok": true,
+   "detail": "{\"top\":8,\"bottom\":61.1875,\"left\":8,\"right\":156.875}"
+  },
+  {
+   "name": "tablet-text-200: chart labels clear of each other and of chart lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet-text-200: no word broken inside the word (main, footer)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet-text-200: no scroll region hides content sideways",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet-text-200: nothing runs past its card's padding edge",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet-text-200: the arm bars of each pair share one length",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "tablet-text-200: skip link hidden until focused",
+   "ok": true,
+   "detail": "bottom -8.0 px"
+  },
+  {
+   "name": "tablet-text-200: skip link fully visible on focus",
+   "ok": true,
+   "detail": "{\"top\":8,\"bottom\":88.390625,\"left\":8,\"right\":271.75}"
+  },
+  {
+   "name": "tablet-text-200: 6 band captures cover the 22497 px page",
+   "ok": true,
+   "detail": "0, 4096, 8192, 12288, 16384, 18401"
+  },
+  {
+   "name": "tablet-text-200: no band capture repeats another",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone-text-250: chart labels clear of each other and of chart lines",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone-text-250: no word broken inside the word (main, footer)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone-text-250: no scroll region hides content sideways",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone-text-250: nothing runs past its card's padding edge",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone-text-250: the arm bars of each pair share one length",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "phone-text-250: skip link hidden until focused",
+   "ok": true,
+   "detail": "bottom -8.0 px"
+  },
+  {
+   "name": "phone-text-250: skip link fully visible on focus",
+   "ok": true,
+   "detail": "{\"top\":8,\"bottom\":102,\"left\":8,\"right\":329.1875}"
+  },
+  {
+   "name": "phone-text-250: 15 band captures cover the 57345 px page",
+   "ok": true,
+   "detail": "0, 4096, 8192, 12288, 16384, 20480, 24576, 28672, 32768, 36864, 40960, 45056, 49152, 53248, 53249"
+  },
+  {
+   "name": "phone-text-250: no band capture repeats another",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "404 phone: skip link hidden until focused",
+   "ok": true,
+   "detail": "bottom -8.0 px"
+  },
+  {
+   "name": "404 phone: skip link fully visible on focus",
+   "ok": true,
+   "detail": "{\"top\":8,\"bottom\":61.1875,\"left\":8,\"right\":157.171875}"
+  },
+  {
+   "name": "404 phone: no word broken inside the word (main, footer)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "404 phone-text-250: skip link hidden until focused",
+   "ok": true,
+   "detail": "bottom -8.0 px"
+  },
+  {
+   "name": "404 phone-text-250: skip link fully visible on focus",
+   "ok": true,
+   "detail": "{\"top\":8,\"bottom\":102,\"left\":8,\"right\":313.03125}"
+  },
+  {
+   "name": "404 phone-text-250: no word broken inside the word (main, footer)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 45,
+ "failed": 0
+}

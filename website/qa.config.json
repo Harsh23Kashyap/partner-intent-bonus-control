@@ -1,0 +1,338 @@
+{
+ "base": "/",
+ "readySelector": "#main[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "coordination-site-prefs"
+ ],
+ "steps": [
+  {
+   "name": "filter maze 0002",
+   "actions": [
+    {
+     "click": "label:has(input[name=maze][value='0002'])"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#case-title",
+      "maze 0002"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "filter longest band",
+   "actions": [
+    {
+     "click": "label:has(input[name=band][value='2'])"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#case-facts",
+      "13 or more"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "outcome control fewer",
+   "actions": [
+    {
+     "click": "label:has(input[name=outcome][value='fewer'])"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#case-compare",
+      "fewer steps than IntentMCTS"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "keyboard moves in the pair list",
+   "actions": [
+    {
+     "focus": "#pair-list"
+    },
+    {
+     "press": "End"
+    },
+    {
+     "press": "ArrowUp"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#pair-list [aria-selected=true]"
+    }
+   ]
+  },
+  {
+   "name": "next pair button",
+   "actions": [
+    {
+     "click": "#next-pair"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#case-title",
+      "Pair"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "player one side",
+   "actions": [
+    {
+     "click": "label:has(input[name=side][value='p1'])"
+    }
+   ],
+   "expect": [
+    {
+     "count": [
+      "[data-slot='case-board'] .wall-2",
+      0
+     ]
+    },
+    {
+     "text": [
+      "#case-board-title",
+      "player one's side"
+     ]
+    },
+    {
+     "text": [
+      "[data-slot='case-legend']",
+      "Player one's walls"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "player two side",
+   "actions": [
+    {
+     "click": "label:has(input[name=side][value='p2'])"
+    }
+   ],
+   "expect": [
+    {
+     "count": [
+      "[data-slot='case-board'] .wall-1",
+      0
+     ]
+    },
+    {
+     "text": [
+      "#case-board-title",
+      "player two's side"
+     ]
+    },
+    {
+     "text": [
+      "[data-slot='case-legend']",
+      "Player two's walls"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "both sides",
+   "actions": [
+    {
+     "click": "label:has(input[name=side][value='both'])"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#case-board-title",
+      "both sides"
+     ]
+    },
+    {
+     "text": [
+      "[data-slot='case-legend']",
+      "Only player one's side"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "search with no match shows empty state",
+   "actions": [
+    {
+     "fill": [
+      "#find",
+      "999"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#no-match"
+    },
+    {
+     "text": [
+      "#match-count",
+      "0 pairs match"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "clear filters restores the list",
+   "actions": [
+    {
+     "click": "#clear-filters"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#match-count",
+      "405 pairs match"
+     ]
+    },
+    {
+     "hidden": "#no-match"
+    }
+   ]
+  },
+  {
+   "name": "search for one pair",
+   "actions": [
+    {
+     "fill": [
+      "#find",
+      "404"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#match-count",
+      "^1 pair matches"
+     ]
+    },
+    {
+     "text": [
+      "#case-title",
+      "Pair 404"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "reset strip then step forward",
+   "actions": [
+    {
+     "fill": [
+      "#find",
+      ""
+     ]
+    },
+    {
+     "click": "#reset"
+    },
+    {
+     "click": "#step-forward"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#strip-latest",
+      "^1 of 405 pairs shown"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "range shows every pair",
+   "actions": [
+    {
+     "fill": [
+      "#shown",
+      "405"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#strip-latest",
+      "405 of 405 pairs shown"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open the evidence drawer",
+   "actions": [
+    {
+     "click": "#evidence-title"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "#claim-C3"
+    }
+   ]
+  },
+  {
+   "name": "open the ruler table",
+   "actions": [
+    {
+     "click": ".table-alt summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": ".table-alt table"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   },
+   {
+    "text": [
+     "#strip-latest",
+     "405 of 405 pairs shown"
+    ]
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "Paused"
+    ]
+   }
+  ]
+ },
+ "colorSchemes": [
+  "dark"
+ ],
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 tools/check_export.py {file}"
+ },
+ "minTabStops": 12
+}

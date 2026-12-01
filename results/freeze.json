@@ -1,0 +1,26 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-11-30T23:51:42+0530",
+ "files": {
+  "PROTOCOL.md": "bf067e8361f33ee5766f97779bc4c92f0536a5bd2607e01fb58e67ff21988f64",
+  "environment/pyproject.toml": "a2f2cd559b8bc47cdd6c83f304090825c6f6d728432f306650c3f0afcfb89a7c",
+  "environment/upstream-inputs.json": "5af5b1c0bf04d475fb87e6ee2f68bbcb65eeb397e4d990dbd29a0e49c3f44bb8",
+  "environment/uv.lock": "beea4e69c0f366e7fb3b983fec4400845c184ef3bbd3450a30181dd53c70edbb",
+  "results/eval-cohort.json": "ee60c78973fa8d4771c2ebeff3519939251998d4f884830b8aa4fd31686a3848",
+  "scripts/analyze_eval.py": "671a645f32c1d8567f322c5beeee4a8ee0f039e4e99358e7f30f63f2d61d7efa",
+  "scripts/make_eval_cohort.py": "fe0cb722bac35262500f886d2452eca7da0f6f0815e7c23f66af79485460a485",
+  "scripts/receipt.py": "6a18d66b8d811b076a387417d14b59588204fe616e87e025247930628ae209f2",
+  "scripts/run_dev.py": "c0a32806356a4633fece77bfca296eb6833d9dbd2a5de38238316262828b01a4",
+  "scripts/run_eval.py": "d504f2c7cf8f795b93b11135d47aa805269945e071634cfe7e0ba301e0a18af7",
+  "scripts/run_extension.sh": "11b79bc43923e19bbf0dfeec6829ce56062acec1514c436fe9332ec72ade3d15",
+  "src/coordexp/__init__.py": "c219929cd0f53113fc20c72a1dfcec7a7fbe4c1238d2d74e9470168c329db271",
+  "src/coordexp/analysis.py": "074ec9a9d69f1fd6b46e3c9807b58d06a4acf76827ea79d96d1eaa3ac44c922c",
+  "src/coordexp/cohort.py": "d69373d40999689cdcf87eb6363fe77fa16a43a67570cff12e94bb1a50e11934",
+  "src/coordexp/episode.py": "efeac75df4acd15cc867fe08bd0da9b166a15c13b14149d0a214a816fc94276f",
+  "src/coordexp/evaluation.py": "a89d603f5914a83eeaa9e78bec939960f1dc45737e4cf7a655cec74306836a83",
+  "src/coordexp/guard.py": "77fb548985dc189c657b733cb90b90877dd840c76b1fd18323c4a37e5c1d4497",
+  "src/coordexp/upstream.py": "1139a4f6306392db95a8d19a4474bf9a2e3fc08ba826e8aa96fd3d45d5e2ac26",
+  "tests/test_episode.py": "7e14ef0571e12053e48f5d582a06d8ec36a0b9e03f29d5fb9749be1efc4f47c6",
+  "tests/test_evaluation.py": "0aa61e0c59e4f10dda7efa7657efc396766a770650ab40c9f9b598e969a2d9ae"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "runs": [
+  "results/baseline/run-1",
+  "results/baseline/run-2"
+ ],
+ "compared_fields": [
+  "steps",
+  "success",
+  "switches",
+  "tie_active",
+  "tie_changed"
+ ],
+ "shared_episodes": 144,
+ "identical": 144,
+ "differences": []
+}
