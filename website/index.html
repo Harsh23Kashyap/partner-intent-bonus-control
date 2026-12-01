@@ -34,12 +34,10 @@
           <p class="result-label" id="result-label">Control over IntentMCTS, ratio of geometric-mean steps</p>
           <p class="result-figure"><span class="big">0.931</span><span class="verdict">Inconclusive</span></p>
           <p class="result-text" data-claim="C3">In simulation, on 405 of 17,519 evaluation-pool pairs, 1 trial each, on three 9 by 9 mazes that may not be the paper's, the control took 0.931 times IntentMCTS's steps (95 percent interval 0.848 to 1.024).</p>
-          <p class="result-note" data-claim="C18">The 405 pairs follow the sealed cohort rule: pool pairs with an oracle length of 5 or more, 45 per maze and length band, picked by a hash of maze, start and goal before the evaluation run.</p>
         </div>
 
-        <p class="control-result" data-claim="C5">Both bonus arms took fewer steps than No-Intent: IntentMCTS 0.877 times its steps (95 percent interval 0.794 to 0.969) and the control 0.816 times (0.743 to 0.900), each with a Holm-adjusted p below 0.05.</p>
-
         <p class="actions"><a class="button primary" href="#inspect">Inspect a pair</a><a class="text-link" href="#extension">How the decision was made</a></p>
+        <details class="opening-details"><summary>Cohort and baseline details</summary><p class="result-note" data-claim="C18">The 405 pairs follow the sealed cohort rule: pool pairs with an oracle length of 5 or more, 45 per maze and length band, picked by a hash of maze, start and goal before the evaluation run.</p><p class="control-result" data-claim="C5">Both bonus arms took fewer steps than No-Intent: IntentMCTS 0.877 times its steps (95 percent interval 0.794 to 0.969) and the control 0.816 times (0.743 to 0.900), each with a Holm-adjusted p below 0.05.</p></details>
       </div>
 
       <figure class="example card" aria-labelledby="example-caption">
