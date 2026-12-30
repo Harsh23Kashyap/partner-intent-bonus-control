@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "data_sha256": "5f45be43a1ba93f5791ef7dd0c315084a59ad14e91a0da4690337a8c67e350db",
+ "claim_ids": [
+  "C3",
+  "C8"
+ ],
+ "exported_at": "2026-12-30T13:38:38.426Z",
+ "kind": "case packet",
+ "mode": "saved replay of recorded episodes",
+ "pair": {
+  "index": 404,
+  "maze": "0002",
+  "start": [
+   4,
+   8
+  ],
+  "goal": [
+   5,
+   1
+  ],
+  "band": 2,
+  "band_label": "13 or more",
+  "oracle": 14,
+  "seed": 458860351
+ },
+ "episodes": [
+  {
+   "arm": "none",
+   "letter": "A",
+   "name": "No-Intent",
+   "steps": 86,
+   "switches": 40,
+   "success": true
+  },
+  {
+   "arm": "discounted",
+   "letter": "B",
+   "name": "IntentMCTS",
+   "steps": 79,
+   "switches": 25,
+   "success": true
+  },
+  {
+   "arm": "self_plan",
+   "letter": "C",
+   "name": "Control",
+   "steps": 48,
+   "switches": 12,
+   "success": true
+  }
+ ],
+ "board_view": "both",
+ "sources": {
+  "episodes": "results/extension/run-1/episodes.jsonl",
+  "episodes_sha256": "a2031d978efd377e5e26596f1f13fa3414b616130ce85e3bdc617506be89014e",
+  "validation": "results/extension-run-1-validation.json",
+  "validation_sha256": "941bf3a5ddae836a328304e8cdd4dc5fc3edc3a174fd0c0ddd0b79ac514b0804",
+  "maze_layout_sha256": "c6f7a20c1afa7ebb0013d29b9c8608fd15490d7fba020acab6044278fb78512b",
+  "upstream_repo": "https://github.com/vivianchen98/mhri_intent",
+  "upstream_commit": "9e7c90b2a858252f2783096a54b04eb7f837923b"
+ },
+ "checker": "python3 tools/check_export.py <this file>"
+}
