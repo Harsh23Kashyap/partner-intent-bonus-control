@@ -67,7 +67,7 @@ npm run preview    # serves dist/ on 127.0.0.1
 
 `SITE_BASE` sets the base path. The repository build uses `/partner-intent-bonus-control/` for GitHub Pages. `website/README.md` describes the checks and the saved-data boundary.
 
-The browser and layout results are in `qa/qa-report.json` and `qa/layout-check-summary.json`. A case packet downloaded by the inspector passes `python3 tools/check_export.py <case packet>`. The layout run covers chart labels, table columns, word wrapping, card boundaries and the skip link at phone and tablet sizes, including 200 and 250 percent text. It needs Playwright and Google Chrome (`tools/README.md`).
+The browser and layout results are in `qa/qa-report.json` and `qa/layout-check-summary.json`. A case packet downloaded by the inspector passes `python3 tools/check_export.py <case packet>`. The layout run covers chart labels, table columns, word wrapping, card boundaries and the skip link at phone and tablet sizes, including 200 and 250 percent text. It needs Playwright and Google Chrome (`tools/README.md`). The fresh hosted review from 31 December 2026 is in `website/UI-REVIEW.md` and `qa/refresh-2026-12-31.json`.
 
 ## Evidence labels
 

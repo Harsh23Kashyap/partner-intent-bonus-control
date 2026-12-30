@@ -1,0 +1,182 @@
+{
+  "professor": "Ufuk Topcu",
+  "project": "partner-intent-bonus-control",
+  "checkedAt": "2026-12-31",
+  "site": "https://harsh23kashyap.github.io/partner-intent-bonus-control/",
+  "repository": "https://github.com/Harsh23Kashyap/partner-intent-bonus-control",
+  "designReview": {
+    "status": "Retained after fresh visual inspection; no layout defect found.",
+    "screenshotsReviewed": [
+      "desktop-top.png",
+      "phone-top.png",
+      "desktop-example-bars.png",
+      "phone-text-250-example-bars.png"
+    ]
+  },
+  "layout": {
+    "passed": 45,
+    "failed": 0,
+    "views": [
+      {
+        "name": "phone",
+        "width": 390,
+        "height": 844,
+        "text": 100
+      },
+      {
+        "name": "tablet",
+        "width": 768,
+        "height": 1024,
+        "text": 100
+      },
+      {
+        "name": "desktop",
+        "width": 1440,
+        "height": 900,
+        "text": 100
+      },
+      {
+        "name": "tablet-text-200",
+        "width": 768,
+        "height": 1024,
+        "text": 200
+      },
+      {
+        "name": "phone-text-250",
+        "width": 390,
+        "height": 844,
+        "text": 250
+      }
+    ],
+    "checks": 45,
+    "sourceReport": "layout-check.json",
+    "sha256": "51bd60fc08200b72c9b56b36bb88d85a1f2bb734bb252467bcb43faf153da999"
+  },
+  "axe": {
+    "runs": 8,
+    "violations": 0,
+    "incompleteRuns": 7,
+    "states": {
+      "desktop-dark": {
+        "violations": 0,
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      "desktop-default": {
+        "violations": 0,
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      "desktop-expanded": {
+        "violations": 0,
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      "phone-404": {
+        "violations": 0,
+        "incomplete": []
+      },
+      "phone-default": {
+        "violations": 0,
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      "phone-expanded": {
+        "violations": 0,
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      "tablet-default": {
+        "violations": 0,
+        "incomplete": [
+          "color-contrast"
+        ]
+      },
+      "tablet-expanded": {
+        "violations": 0,
+        "incomplete": [
+          "color-contrast"
+        ]
+      }
+    },
+    "note": "Axe could not infer the SVG chart background on seven views. The chart palette pairs are checked in qa/contrast.txt."
+  },
+  "hostedInteractions": {
+    "passed": 17,
+    "failed": 0,
+    "details": [
+      "HTTP 200 and no browser console errors",
+      "saved pair list loaded",
+      "maze filter narrowed to 135 pairs",
+      "keyboard movement changed the inspector",
+      "board side switch",
+      "case packet download and validation",
+      "next pair control",
+      "finite playback start and pause",
+      "playback reset",
+      "390px and 320px layouts without horizontal overflow",
+      "dark theme",
+      "reduced-motion layout with playback hidden and all 405 saved pairs available",
+      "custom 404 returns HTTP 404 and renders its not-found message",
+      "first keyboard stop on 404 page is the skip link to main content",
+      "only failed network request on 404 path is the expected 404 document"
+    ]
+  },
+  "lighthouse": {
+    "version": "13.9.1",
+    "target": "live GitHub Pages site",
+    "fieldData": false,
+    "desktop": {
+      "fetchTime": "2026-12-30T20:56:40.178Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcp": "0.3\u00a0s",
+      "cls": "0.004",
+      "tbt": "0\u00a0ms",
+      "consoleErrorsAudit": true
+    },
+    "mobile": {
+      "fetchTime": "2026-12-30T20:57:20.861Z",
+      "scores": {
+        "performance": 100,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "lcp": "1.0\u00a0s",
+      "cls": "0",
+      "tbt": "40\u00a0ms",
+      "consoleErrorsAudit": true
+    }
+  },
+  "copyReview": {
+    "status": "Reviewed for plain, specific wording and public development-tool mentions.",
+    "matchesForDevelopmentToolTerms": 0,
+    "scope": [
+      "website/",
+      "README.md"
+    ],
+    "searchTerms": [
+      "Codex",
+      "Claude",
+      "ChatGPT",
+      "AI-generated"
+    ]
+  },
+  "research": {
+    "changed": false,
+    "scope": "No experiment or scientific result changed."
+  },
+  "manualWorkRemaining": [
+    "VoiceOver screen-reader session on macOS"
+  ]
+}

@@ -1,8 +1,8 @@
 # UI review
 
-**Audited:** 30 December 2026
+**Audited:** 31 December 2026
 **Baseline:** `UI-SPEC.md`
-**Screenshots:** Captured locally at desktop, tablet, phone, expanded details, large text and interaction states. Image files remain with local QA evidence.
+**Screenshots:** Refreshed at desktop, tablet, phone, expanded details, 200 percent tablet text, 250 percent phone text and interaction states. The dated summary is in `qa/refresh-2026-12-31.json`; screenshots are in the refresh session evidence folder.
 
 ## Pillar scores
 
@@ -17,15 +17,18 @@
 
 **Overall: 23/24**
 
-## Performance
+## Fresh hosted checks
 
-Lighthouse 13.9.1 on the local production-base build scored 100 for performance, accessibility, best practices and SEO on both desktop and mobile. Desktop FCP and LCP were 0.3 s, CLS 0.001 and TBT 0 ms. Mobile FCP and LCP were 1.2 s, CLS 0.002 and TBT 0 ms. These are local lab results, not field data.
+Lighthouse 13.9.1 on the live GitHub Pages URL scored 100 for performance, accessibility, best practices and SEO on both desktop and mobile. Desktop LCP was 0.3 s, CLS 0.004 and TBT 0 ms. Mobile LCP was 1.0 s, CLS 0 and TBT 40 ms. These are lab measurements, not field data. The dated report is `qa/refresh-2026-12-31.json`.
+
+The refreshed layout runner passed 45 of 45 checks, including 320, 390, 768 and 1440 pixel widths, 200 percent tablet text, 250 percent phone text, chart labels, case bars, focus placement and the custom 404 page. Eight axe runs recorded zero WCAG 2.1 A/AA violations. Axe left the SVG chart background contrast check incomplete on seven views because it could not infer the SVG background. The declared chart color pairs are recorded in `qa/contrast.txt`.
+
+The live interaction run passed 17 checks for filtering, keyboard list movement, changing board side, case navigation, JSON export, playback, reset, dark mode, reduced motion, 320/390 pixel overflow and the custom 404 page. That route correctly returns HTTP 404, which Chrome logs as the document's failed request. No other request failed. A manual VoiceOver session remains outstanding.
 
 ## Priority follow-up
 
 1. Run a manual VoiceOver pass through the opening result, filter groups, pair list, board switch, playback and case-packet export.
-2. Confirm the custom 404 page and its keyboard focus order on the live GitHub Pages route.
-3. Re-run the link and browser checks after any future content or route change.
+2. Re-run the link and browser checks after any future content or route change.
 
 ## Detailed findings
 
@@ -47,7 +50,7 @@ The opening uses a result column beside the two-sided maze in `index.html` lines
 
 ### Pillar 5: Spacing (4/4)
 
-`src/styles.css` uses the shared content width and responsive grids for the opening, inspector, charts and methods. The latest layout report records 45 passed and 0 failed checks at desktop, tablet, phone and large text sizes. The mobile export control that exceeded its card by about 4 CSS pixels at 250 percent text now uses responsive horizontal padding.
+`src/styles.css` uses the shared content width and responsive grids for the opening, inspector, charts and methods. The 31 December layout report records 45 passed and 0 failed checks at desktop, tablet, phone and large text sizes. The mobile export control that exceeded its card by about 4 CSS pixels at 250 percent text now uses responsive horizontal padding.
 
 ### Pillar 6: Experience design (3/4)
 
@@ -64,5 +67,5 @@ The opening uses a result column beside the two-sided maze in `index.html` lines
 - `website/UI-SPEC.md`
 - `website/palette.json`
 - `qa/qa-report.json`
-- `qa/layout-check-summary.json`
+- `qa/refresh-2026-12-31.json`
 - `qa/contrast.txt`
