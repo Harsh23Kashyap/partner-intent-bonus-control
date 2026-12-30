@@ -1,5 +1,7 @@
 # A same-bonus control for IntentMCTS in Gnomes at Night
 
+Live site: https://harsh23kashyap.github.io/partner-intent-bonus-control/
+
 An independent study of "Human-Agent Coordination in Games under Incomplete Information via Multi-Step Intent" by Shenghui Chen, Ruihan Zhao, Sandeep Chinchali and Ufuk Topcu (AAMAS 2025, arXiv 2410.18242v2), run in simulation on the authors' released planner (mhri_intent, commit `9e7c90b`). It adds one control arm the paper does not have, runs it beside the paper's IntentMCTS and No-Intent arms on a sealed cohort, and ships a static site for inspecting every pair.
 
 ## Question
@@ -68,7 +70,7 @@ Two checks of the built site run from this folder: `python3 tools/check_export.p
 
 ## Evidence labels
 
-Each claim in `claims.json` carries one label: `locally frozen` (fixed in the sealed protocol before the run), `actual local execution` (run here, not part of the rerun comparison), `authored diagnostic` (a counter we added), `separately implemented local validation` (recomputed by the validator), `clean rerun` (replayed identically from a fresh environment), `unrun`. The site is `locally QA checked`; it is not deployed.
+Each claim in `claims.json` carries one label: `locally frozen` (fixed in the sealed protocol before the run), `actual local execution` (run here, not part of the rerun comparison), `authored diagnostic` (a counter we added), `separately implemented local validation` (recomputed by the validator), `clean rerun` (replayed identically from a fresh environment), `unrun`. The public site is live at the link above. `qa/qa-report.json` records checks run on December 1, 2026, before the current Pages deployment.
 
 ## Limits
 
