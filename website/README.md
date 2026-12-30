@@ -1,28 +1,33 @@
-# website
+# Website
 
-The study page and the case inspector, built with Vite and TypeScript and no framework.
+The study page and case inspector use Vite and TypeScript without a UI framework.
 
-- `index.html` holds every sentence of the report. Sentences that carry a claim are copied from `../claims.json` and tagged `data-claim`.
-- `src/` draws the data-driven parts: `board.ts` (the two-sided maze), `charts.ts` (the decision ruler and the pair strip), `main.ts` (loading, Retry, the inspector, playback and export), plus the starter's `data.ts`, `prefs.ts`, `playback.ts` and `export.ts`.
-- `build/project_data.py` writes `public/data.json` from files covered by the passed validation record and from the pinned maze layouts. It refuses to run if any of them changed.
-- `build/check_projection.py` recomputes every field of `dist/data.json` from the raw files, compares every tagged sentence with `claims.json`, checks every number in the built pages against the claims and `claims-allow.txt`, and checks the links.
-- `UI-SPEC.md` is the design contract, `palette.json` the declared contrast pairs, `design-entry.json` the registry entry, `qa.config.json` the QA runner's script and `UNSLOP_REVIEW.md` the screenshot review.
+- `index.html` contains the report copy. Claim-bearing sentences match `claims.json` and carry `data-claim` identifiers.
+- `src/` draws the two-sided maze, decision ruler and pair strip, and handles saved data, filtering, keyboard navigation, playback and case-packet export.
+- `public/data.json` is the checked replay used by the public build. `build/check_projection.py` compares it with the published episodes, cohort, analysis, claim text, structural numbers, maze-wall projections and local links.
+- `build/maze-projection-pins.json` records the wall-array hashes from the pinned `mhri_intent` checkout at commit `9e7c90b2a858252f2783096a54b04eb7f837923b`.
+- `UI-SPEC.md` records the design contract. `UNSLOP_REVIEW.md` and `UI-REVIEW.md` record visual checks. `COPY_REVIEW.md` covers the text shown in the interface.
 
 ## Build and check
 
 ```sh
 npm ci
-npm run build      # writes public/data.json, type-checks, then builds dist/
-npm run check      # projection, claims and link check; prints PASS or FAIL
-npm run preview    # serves dist/ on 127.0.0.1
+npm run build       # checks committed public data, type-checks and builds dist/
+npm run check       # checks the public replay, claims, numbers and local links
+npm run check:full  # also checks maze output against a pinned upstream checkout
+npm run check:layout # browser layout, charts and large-text checks
+npm run check:a11y   # axe checks across desktop, tablet, phone and 404 states
+npm run preview     # serves dist/ on 127.0.0.1
 ```
 
-The data step reads the upstream checkout at `../private/src-clone/mhri_intent` for the maze layouts. On a machine without it, clone https://github.com/vivianchen98/mhri_intent at commit 9e7c90b2a858252f2783096a54b04eb7f837923b into that path first.
+The build reads the committed `public/data.json`; it does not run an experiment or regenerate research results. `build/project_data.py` can regenerate that projection only when the validation record and upstream inputs match their pins. The original research freeze and its inputs remain unchanged.
+
+For `npm run check:full`, clone `https://github.com/vivianchen98/mhri_intent` at commit `9e7c90b2a858252f2783096a54b04eb7f837923b` into `private/src-clone/mhri_intent`. The public build does not require that checkout because the saved replay and wall projections are checked into the repository.
 
 ## Base path
 
-`vite.config.ts` reads `SITE_BASE` (default `./`). With the default, assets resolve relative to the page, which works for the home page and for a 404 one level below it. A host that serves the 404 page for deeper paths needs `SITE_BASE` set to the absolute base, for example `SITE_BASE=/study/ npm run build`.
+`vite.config.ts` reads `SITE_BASE` (default `./`). The repository build uses `/partner-intent-bonus-control/` so assets work on GitHub Pages, including the custom 404 page.
 
 ## QA
 
-From the toolkit: `cd ../../../toolkit/qa && node qa.mjs <package folder>`. Reports go to `../qa/`; earlier reports move to `../qa/history/`. The case packet the QA run downloads is checked by `python3 tools/check_export.py <packet>` from the package folder. Chart label collisions, words broken inside the word, table columns hidden in a sideways scroll, content past a card's edge, the skip link at large text and band captures of pages taller than 16,000 px come from `node tools/layout_check.mjs` from the package folder (`tools/README.md`), because `qa.config.json` has no setting for them.
+`../qa/qa-report.json` records the latest browser checks. `../qa/layout-check-summary.json` records the responsive layout run. `../qa/lighthouse/` has local lab results. The latest review covered desktop, tablet, phone, the 404 page, expanded details, keyboard movement, filtering, playback and export. Screenshots are kept with local test evidence rather than committed.

@@ -1,4 +1,13 @@
 {
- "violations": [],
- "incomplete": []
+  "checkedAt": "2026-12-30T13:48:18.926Z",
+  "engine": "axe-core 4.14.1",
+  "page": "phone-404",
+  "viewportWidth": 390,
+  "colorScheme": "light",
+  "violationCount": 0,
+  "incompleteCount": 0,
+  "passCount": 8,
+  "violations": [],
+  "incomplete": [],
+  "httpStatus": 200
 }

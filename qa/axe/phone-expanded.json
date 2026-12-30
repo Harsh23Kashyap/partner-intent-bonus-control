@@ -1,13 +1,19 @@
 {
- "violations": [],
- "incomplete": [
-  {
-   "id": "aria-prohibited-attr",
-   "nodes": 2
-  },
-  {
-   "id": "color-contrast",
-   "nodes": 11
-  }
- ]
+  "checkedAt": "2026-12-30T13:48:09.801Z",
+  "engine": "axe-core 4.14.1",
+  "page": "phone-expanded",
+  "viewportWidth": 390,
+  "colorScheme": "light",
+  "violationCount": 0,
+  "incompleteCount": 1,
+  "passCount": 37,
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": 11
+    }
+  ],
+  "httpStatus": 200
 }

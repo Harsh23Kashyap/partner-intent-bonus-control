@@ -108,7 +108,7 @@ section { padding-top: 64px; padding-bottom: 64px; }
 
 .button {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  min-height: 44px; padding: 0.4em 16px; border-radius: 8px;
+  min-height: 44px; padding: 0.4em clamp(8px, 4vw, 16px); border-radius: 8px;
   border: 1px solid var(--border); background: var(--card); color: var(--text);
   font: 500 0.9375rem/1 var(--body); text-decoration: none; cursor: pointer;
   transition: background-color 150ms var(--ease), border-color 150ms var(--ease), transform 150ms var(--ease);

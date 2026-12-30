@@ -2,3 +2,7 @@ node_modules/
 .venv/
 .env
 .DS_Store
+private/
+qa/history/
+qa/layout/
+**/__pycache__/

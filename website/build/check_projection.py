@@ -27,6 +27,12 @@ def sha(path):
         return hashlib.sha256(f.read()).hexdigest()
 
 
+def wall_projection_sha256(walls):
+    projection = {side: walls[side] for side in ("p1", "p2")}
+    packed = json.dumps(projection, sort_keys=True, separators=(",", ":")).encode()
+    return hashlib.sha256(packed).hexdigest()
+
+
 def src(rel):
     with open(os.path.join(PKG, rel)) as f:
         return json.load(f)
@@ -69,7 +75,7 @@ class ClaimText(HTMLParser):
             self.stack[-1][2].append(data)
 
 
-def check_data(data, claims):
+def check_data(data, claims, public=False):
     body = {k: v for k, v in data.items() if k != "data_sha256"}
     if hashlib.sha256(json.dumps(body, sort_keys=True).encode()).hexdigest() != data["data_sha256"]:
         fail("data_sha256 does not match the data body")
@@ -125,12 +131,29 @@ def check_data(data, claims):
     if len(data["pairs"]) != len(episodes) // 3:
         fail("pair count differs from the episode file")
 
-    pins = src("environment/upstream-inputs.json")["files"]
+    upstream = src("environment/upstream-inputs.json")
+    projection_pins = src("website/build/maze-projection-pins.json")
+    pins = upstream["files"]
+    if data["provenance"]["upstream_commit"] != projection_pins["upstream_commit"]:
+        fail("maze wall projection pins name a different upstream commit")
     for maze, walls in data["mazes"].items():
         rel = f"src/mhri/envs/maze_layouts/{maze}.json"
-        path = os.path.join(PKG, "private", "src-clone", "mhri_intent", rel)
-        if sha(path) != pins[rel] or walls["sha256"] != pins[rel]:
+        if walls["sha256"] != pins[rel]:
             fail(f"maze {maze}: layout hash differs from its pin")
+        wall_pin = projection_pins["wall_projection_sha256"].get(maze)
+        if not wall_pin or wall_projection_sha256(walls) != wall_pin:
+            fail(f"maze {maze}: saved wall arrays differ from the pinned projection")
+        if public:
+            for side in ("p1", "p2"):
+                v, h = walls[side]["v"], walls[side]["h"]
+                if len(v) != 9 or any(len(row) != 8 or set(row) - {"0", "1"} for row in v):
+                    fail(f"maze {maze} {side}: vertical wall shape is invalid")
+                if len(h) != 8 or any(len(row) != 9 or set(row) - {"0", "1"} for row in h):
+                    fail(f"maze {maze} {side}: horizontal wall shape is invalid")
+            continue
+        path = os.path.join(PKG, "private", "src-clone", "mhri_intent", rel)
+        if sha(path) != pins[rel]:
+            fail(f"maze {maze}: upstream layout differs from its pin")
         with open(path) as f:
             layout = json.load(f)
         for side, key in (("p1", "p1-walls"), ("p2", "p2-walls")):
@@ -186,20 +209,28 @@ def check_pages(claims):
                 if link[1:] and link[1:] not in parser.ids:
                     fail(f"{name}: anchor {link} has no target")
                 continue
-            target = os.path.normpath(os.path.join(DIST, link.split("#")[0].split("?")[0]))
-            if link not in ("./", ".") and not os.path.exists(target):
-                fail(f"{name}: link {link} does not resolve in dist/")
+            clean = link.split("#")[0].split("?")[0]
+            base = os.environ.get("SITE_BASE", "./")
+            if clean.startswith("/") and base.startswith("/") and clean.startswith(base):
+                clean = clean[len(base):]
+            target = os.path.normpath(os.path.join(DIST, clean.lstrip("/")))
+            if clean in ("", "/", "./", "."):
+                target = os.path.join(DIST, "index.html")
+            if not os.path.exists(target):
+                fail(f"{name}: link {link} does not resolve in dist/ under SITE_BASE={base}")
     return tagged
 
 
 def main():
+    public = "--public" in sys.argv[1:]
     claims = src("claims.json")["claims"]
     with open(os.path.join(DIST, "data.json")) as f:
-        check_data(json.load(f), claims)
+        check_data(json.load(f), claims, public=public)
     tagged = check_pages(claims)
     for p in problems:
         print("FAIL", p)
-    print(f"projection check {'FAIL' if problems else 'PASS'} ({tagged} tagged sentences, {len(problems)} problems)")
+    mode = "public projection" if public else "full projection"
+    print(f"{mode} check {'FAIL' if problems else 'PASS'} ({tagged} tagged sentences, {len(problems)} problems)")
     sys.exit(1 if problems else 0)
 
 

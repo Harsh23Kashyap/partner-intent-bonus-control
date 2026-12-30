@@ -1,11 +1,21 @@
 {
- "label": "localhost lab result, not hosted PageSpeed",
- "scores": {
-  "performance": 100,
-  "accessibility": 100,
-  "best-practices": 100,
-  "seo": 60,
-  "agentic-browsing": 100
- },
- "cls": 0.002506090563867751
+  "checked_at": "2026-12-30T19:20:00Z",
+  "label": "Local Lighthouse lab run on the production-base build",
+  "lighthouse_version": "13.9.1",
+  "device": "mobile",
+  "url": "http://127.0.0.1:4362/partner-intent-bonus-control/",
+  "scores": {
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 100,
+    "seo": 100,
+    "agentic-browsing": 100
+  },
+  "metrics": {
+    "first_contentful_paint": "1.2\u00a0s",
+    "largest_contentful_paint": "1.2\u00a0s",
+    "cumulative_layout_shift": 0.001677954144038103,
+    "total_blocking_time": "0\u00a0ms"
+  },
+  "limitations": "Local lab results, not field data. No external PageSpeed field-data report."
 }

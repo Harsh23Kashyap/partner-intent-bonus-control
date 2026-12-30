@@ -5,11 +5,16 @@
   "scripts": {
     "data": "python3 build/project_data.py",
     "typecheck": "tsc --noEmit",
-    "build": "npm run data && tsc --noEmit && vite build",
-    "check": "python3 build/check_projection.py",
-    "preview": "vite preview --host 127.0.0.1"
+    "build": "npm run check && npm run typecheck && SITE_BASE=/partner-intent-bonus-control/ vite build",
+    "check": "SITE_BASE=/partner-intent-bonus-control/ python3 build/check_projection.py --public",
+    "preview": "vite preview --host 127.0.0.1",
+    "check:full": "SITE_BASE=/partner-intent-bonus-control/ python3 build/check_projection.py",
+    "check:layout": "SITE_BASE=/partner-intent-bonus-control/ node ../tools/layout_check.mjs ..",
+    "check:a11y": "SITE_BASE=/partner-intent-bonus-control/ node ../tools/accessibility_check.mjs .."
   },
   "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "1.66.1",
     "typescript": "^5.9.3",
     "vite": "^7.3.8"
   },

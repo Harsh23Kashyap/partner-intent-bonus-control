@@ -106,11 +106,7 @@ Third, the pair strip: 405 marks, one per pair, placed by the log of the control
 
 ## Copy tone
 
-Plain and specific, numbers with denominators, limitations beside the claim they limit. Headlines and labels end without a period. No hype, no exclamation marks, no "for Professor" language. Prose passes /humanizer and the clean-slop scanner.
-
-## Not taken from the /ui skill
-
-The /ui skill's self-contained HTML theme rules (floating toolbar, custom cursor, a looping animated SVG on every page) are for its own single-file pages. Here they conflict with the plan's ban on endless loops and with the research-tool job, and the plan wins.
+Plain and specific, numbers with denominators, limitations beside the claim they limit. Headlines and labels end without a period. No hype, no exclamation marks, no direct address to a professor.
 
 ## References used and the decision each informed
 

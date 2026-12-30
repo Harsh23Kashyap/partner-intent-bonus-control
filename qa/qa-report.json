@@ -1,268 +1,236 @@
 {
- "generated_at": "2026-12-01T01:15:30.410Z",
- "runner": "prt qa 1.0.0",
- "base": "/",
- "checks": [
-  {
-   "name": "desktop: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":1440,\"viewport\":1440,\"offenders\":[]}"
+  "url": "/partner-intent-bonus-control/",
+  "checkedAt": "2026-12-30T13:38:43.150Z",
+  "checks": [
+    {
+      "name": "base-path document response",
+      "pass": true,
+      "detail": "200"
+    },
+    {
+      "name": "result summary has an accessible region name",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "pair inspector has an accessible region name",
+      "pass": true,
+      "detail": "[\"The partner's walls, or just a path bonus?\",\"Inspect a pair\",\"The extension experiment\",\"The paper and what we reproduced\",\"Methods and limits\",\"Control over IntentMCTS, ratio of geometric-mean steps\",\"Pair 67, maze 0001\",\"Recorded episodes for this pair\"]"
+    },
+    {
+      "name": "interactive buttons have accessible names",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "visible copy has no development-tool attribution",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "desktop axe WCAG 2/2.1 A/AA violations",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "no horizontal overflow at 320",
+      "pass": true,
+      "detail": "{\"scroll\":320,\"client\":320}"
+    },
+    {
+      "name": "no horizontal overflow at 390",
+      "pass": true,
+      "detail": "{\"scroll\":390,\"client\":390}"
+    },
+    {
+      "name": "no horizontal overflow at 650",
+      "pass": true,
+      "detail": "{\"scroll\":650,\"client\":650}"
+    },
+    {
+      "name": "no horizontal overflow at 768",
+      "pass": true,
+      "detail": "{\"scroll\":768,\"client\":768}"
+    },
+    {
+      "name": "no horizontal overflow at 1000",
+      "pass": true,
+      "detail": "{\"scroll\":1000,\"client\":1000}"
+    },
+    {
+      "name": "no horizontal overflow at 1440",
+      "pass": true,
+      "detail": "{\"scroll\":1440,\"client\":1440}"
+    },
+    {
+      "name": "step 1: filter maze 0002",
+      "pass": true,
+      "detail": "Pair 6, maze 0002"
+    },
+    {
+      "name": "step 2: filter longest band",
+      "pass": true,
+      "detail": "Gnome startrow 1, column 7Treasurerow 9, column 6Oracle length14 (band 13 or more)Seed (all three arms)1752318191"
+    },
+    {
+      "name": "step 3: outcome control fewer",
+      "pass": true,
+      "detail": "On this pair the control took fewer steps than IntentMCTS (29 against 75), and No-Intent took 77. One pair says little on its own: the ratio over all pairs is in the ruler below."
+    },
+    {
+      "name": "step 4: keyboard moves in the pair list",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "step 5: next pair button",
+      "pass": true,
+      "detail": "Pair 404, maze 0002"
+    },
+    {
+      "name": "step 6: player one side",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "step 6: player one side",
+      "pass": true,
+      "detail": "Maze 0002 from player one's side. The gnome starts at row 5, column 9 and the treasure is at row 6, column 2."
+    },
+    {
+      "name": "step 6: player one side",
+      "pass": true,
+      "detail": "Player one's wallsGnome startTreasure"
+    },
+    {
+      "name": "step 7: player two side",
+      "pass": true,
+      "detail": "0"
+    },
+    {
+      "name": "step 7: player two side",
+      "pass": true,
+      "detail": "Maze 0002 from player two's side. The gnome starts at row 5, column 9 and the treasure is at row 6, column 2."
+    },
+    {
+      "name": "step 7: player two side",
+      "pass": true,
+      "detail": "Player two's wallsGnome startTreasure"
+    },
+    {
+      "name": "step 8: both sides",
+      "pass": true,
+      "detail": "Maze 0002 from both sides. The gnome starts at row 5, column 9 and the treasure is at row 6, column 2."
+    },
+    {
+      "name": "step 8: both sides",
+      "pass": true,
+      "detail": "Only player one's sideOnly player two's sideBoth sidesGnome startTreasure"
+    },
+    {
+      "name": "step 9: search with no match shows empty state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "step 9: search with no match shows empty state",
+      "pass": true,
+      "detail": "0 pairs match"
+    },
+    {
+      "name": "step 10: clear filters restores the list",
+      "pass": true,
+      "detail": "405 pairs match"
+    },
+    {
+      "name": "step 10: clear filters restores the list",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "step 11: search for one pair",
+      "pass": true,
+      "detail": "1 pair matches"
+    },
+    {
+      "name": "step 11: search for one pair",
+      "pass": true,
+      "detail": "Pair 404, maze 0002"
+    },
+    {
+      "name": "step 12: reset strip then step forward",
+      "pass": true,
+      "detail": "1 of 405 pairs shown. Latest: pair 0, maze 0000, control 350 steps, IntentMCTS 52 steps."
+    },
+    {
+      "name": "step 13: range shows every pair",
+      "pass": true,
+      "detail": "405 of 405 pairs shown. Latest: pair 404, maze 0002, control 48 steps, IntentMCTS 79 steps."
+    },
+    {
+      "name": "step 14: open the evidence drawer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "step 15: open the ruler table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "keyboard first stop is skip link",
+      "pass": true,
+      "detail": "{\"tag\":\"A\",\"text\":\"Skip to content\",\"href\":\"#main\"}"
+    },
+    {
+      "name": "case packet downloaded",
+      "pass": true,
+      "detail": "qa/case-packet.json"
+    },
+    {
+      "name": "dark axe WCAG 2/2.1 A/AA violations",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "250 percent phone zoom has no horizontal overflow",
+      "pass": true,
+      "detail": "{\"scroll\":156,\"client\":156}"
+    },
+    {
+      "name": "200 percent tablet zoom has no horizontal overflow",
+      "pass": true,
+      "detail": "{\"scroll\":384,\"client\":384}"
+    },
+    {
+      "name": "custom 404 document exists in build",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "custom 404 has no overflow at 250 percent text",
+      "pass": true,
+      "detail": "{\"scroll\":390,\"client\":390}"
+    },
+    {
+      "name": "no unexpected browser errors",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "axe": {
+    "desktop": {
+      "violations": 0,
+      "incomplete": 1,
+      "passes": 36
+    },
+    "dark": {
+      "violations": 0,
+      "incomplete": 1,
+      "passes": 36
+    }
   },
-  {
-   "name": "axe desktop-default: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "axe desktop-expanded: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "desktop: no page errors",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "tablet: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":768,\"viewport\":768,\"offenders\":[]}"
-  },
-  {
-   "name": "axe tablet-default: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "axe tablet-expanded: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "tablet: no page errors",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "phone: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":390,\"viewport\":390,\"offenders\":[]}"
-  },
-  {
-   "name": "axe phone-default: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "axe phone-expanded: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "phone: no page errors",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "tablet 200% text: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":768,\"viewport\":768,\"offenders\":[]}"
-  },
-  {
-   "name": "tablet 200% text: no text squeezed into a narrow column",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "phone 250% text: no horizontal page overflow",
-   "ok": true,
-   "detail": "{\"pageWidth\":390,\"viewport\":390,\"offenders\":[]}"
-  },
-  {
-   "name": "phone 250% text: no text squeezed into a narrow column",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "keyboard: focusable controls reached",
-   "ok": true,
-   "detail": "29 stops"
-  },
-  {
-   "name": "keyboard: every focus is visible",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "keyboard: first stop is the skip link",
-   "ok": true,
-   "detail": "Skip to content"
-  },
-  {
-   "name": "step: filter maze 0002",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: filter longest band",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: outcome control fewer",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: keyboard moves in the pair list",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: next pair button",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: player one side",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: player two side",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: both sides",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: search with no match shows empty state",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: clear filters restores the list",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: search for one pair",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: reset strip then step forward",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: range shows every pair",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: open the evidence drawer",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "step: open the ruler table",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "steps: no page errors",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "loading state shown while data loads",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "one-shot 503 shows Retry",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "Retry recovers",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "missing data shows an explained error",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "corrupt data shows an explained error",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "storage denied: page still works",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "corrupt preferences: page still works",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "reduced motion: static path shown",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "hidden tab pauses playback",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "axe desktop-dark: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "export downloads and its checker accepts it",
-   "ok": true,
-   "detail": "PASS case packet for pair 67: 3 episodes match results/extension/run-1/episodes.jsonl and the site data 5f45be43a1ba"
-  },
-  {
-   "name": "custom 404 under the base path",
-   "ok": true,
-   "detail": "status 404 "
-  },
-  {
-   "name": "axe phone-404: violations",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "declared palette contrast",
-   "ok": true,
-   "detail": ""
-  },
-  {
-   "name": "lighthouse mobile (localhost lab): perf>=90, a11y 100, CLS<0.05",
-   "ok": true,
-   "detail": "{\"performance\":100,\"accessibility\":100,\"best-practices\":100,\"seo\":60,\"agentic-browsing\":100,\"cls\":0.002506090563867751}"
-  },
-  {
-   "name": "lighthouse desktop (localhost lab): perf>=90, a11y 100, CLS<0.05",
-   "ok": true,
-   "detail": "{\"performance\":100,\"accessibility\":100,\"best-practices\":100,\"seo\":60,\"agentic-browsing\":100,\"cls\":0.0016474676400198465}"
-  }
- ],
- "passed": 51,
- "failed": 0,
- "unverified": [
-  "VoiceOver or NVDA spoken screen-reader session",
-  "task usability study with people"
- ]
+  "errors": [],
+  "exportPath": "qa/case-packet.json",
+  "scope": "Local production-base build. Hosted publication checked separately."
 }

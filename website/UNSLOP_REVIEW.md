@@ -89,3 +89,11 @@ Fixed in the same pass because QA flagged it, not because of a sign: the toolkit
 
 - Nothing from the earlier list: the icon stroke and the double hairline are items 20 and 21 above.
 - The labels drawn inside the decision ruler and the pair strip keep their default size when the page text is enlarged, as the third stage 20 observed (its item 8). They are SVG text placed for each chart width, and browser zoom enlarges them with the rest of the page. The ruler's values are also in "The ruler as a table", which restacks at large text, and the strip's counts are in its caption and the line under it.
+
+## Follow-up review on 30 December 2026
+
+I reviewed fresh desktop, dark-theme, phone, tablet, expanded-detail, large-text and interaction captures against the same signs list. The two-ink maze board, asymmetrical opening, restrained green accent and finite pair playback still fit this study. I left that direction in place.
+
+One new defect appeared at 250 percent phone text. The case-packet button extended about 4 CSS pixels past the card. Its horizontal padding now scales down at narrow widths in `website/src/styles.css`. The fresh 250 percent layout run keeps the control inside the card. The review also checked the landmark semantics after the result and case panels became named sections. Axe reports no WCAG A/AA violations in light or dark mode. It leaves one contrast check incomplete because it cannot infer the background behind the chart SVG text; every declared text and non-text pair in `palette.json` was checked separately in `qa/contrast.txt`.
+
+The latest browser run passed 43 of 43 checks, including all 15 inspector actions. The responsive layout run passed 45 of 45 checks across desktop, tablet, phone, 200 percent tablet text, 250 percent phone text and the 404 page. Current captures remain local test evidence and are not committed as image files.

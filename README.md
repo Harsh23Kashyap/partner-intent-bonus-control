@@ -59,18 +59,19 @@ Site:
 ```sh
 cd website
 npm ci
-npm run build      # writes public/data.json, type-checks, builds dist/
-npm run check      # projection, claims and link check
+npm run build      # checks saved public data, type-checks, builds dist/
+npm run check      # checks the projection, claims, numbers and local links
+npm run check:full  # also compares maze output with the pinned upstream checkout
 npm run preview    # serves dist/ on 127.0.0.1
 ```
 
-`SITE_BASE` sets the base path (default `./`). `website/README.md` explains when to set it.
+`SITE_BASE` sets the base path. The repository build uses `/partner-intent-bonus-control/` for GitHub Pages. `website/README.md` describes the checks and the saved-data boundary.
 
-Two checks of the built site run from this folder: `python3 tools/check_export.py <case packet>` checks a packet downloaded from the inspector, and `node tools/layout_check.mjs` checks chart labels, words broken inside the word, table columns hidden in a sideways scroll, content past a card's edge and the skip link at phone and tablet widths and at 200 and 250 percent text. The second needs Playwright and Google Chrome (`tools/README.md`).
+The browser and layout results are in `qa/qa-report.json` and `qa/layout-check-summary.json`. A case packet downloaded by the inspector passes `python3 tools/check_export.py <case packet>`. The layout run covers chart labels, table columns, word wrapping, card boundaries and the skip link at phone and tablet sizes, including 200 and 250 percent text. It needs Playwright and Google Chrome (`tools/README.md`).
 
 ## Evidence labels
 
-Each claim in `claims.json` carries one label: `locally frozen` (fixed in the sealed protocol before the run), `actual local execution` (run here, not part of the rerun comparison), `authored diagnostic` (a counter we added), `separately implemented local validation` (recomputed by the validator), `clean rerun` (replayed identically from a fresh environment), `unrun`. The public site is live at the link above. `qa/qa-report.json` records checks run on December 1, 2026, before the current Pages deployment.
+Each claim in `claims.json` carries one label: `locally frozen` (fixed in the sealed protocol before the run), `actual local execution` (run here, not part of the rerun comparison), `authored diagnostic` (a counter we added), `separately implemented local validation` (recomputed by the validator), `clean rerun` (replayed identically from a fresh environment), `unrun`. The public site is live at the link above. `qa/qa-report.json` records the latest local browser checks. The current live release is verified separately after publication.
 
 ## Limits
 
@@ -79,7 +80,7 @@ Each claim in `claims.json` carries one label: `locally frozen` (fixed in the se
 - At 405 pairs a true tie would show as a tie with probability about 0.34, so an inconclusive result was the more likely outcome if the two arms were equal.
 - The three mazes (0000, 0001, 0002) were fixed before any run; the paper does not name its simulation mazes. The ratio ranges from 0.846 to 1.052 across them, reported and not modelled.
 - Not run: more than 1 trial per pair, other 9 by 9 mazes, other search budgets, and the per-switch measures the sealed code does not log.
-- The validator was written by a separate agent that imports no study code, but it read the headline ratios before it was written. That is separate context, not independent replication.
+- The validator imports none of the study code, but its author had read the headline ratios before writing it. That makes it a separate implementation, not an independent analysis.
 
 ## Licenses and credits
 

@@ -20,13 +20,16 @@ const outArg = outAt >= 0 ? args.splice(outAt, 2)[1] : null;
 const pkg = path.resolve(args[0] || ".");
 const toolkit = path.resolve(process.env.PRT_TOOLKIT || path.join(pkg, "..", "..", "toolkit"));
 const fromToolkit = path.join(toolkit, "qa", "package.json");
-const { chromium } = createRequire(fs.existsSync(fromToolkit) ? fromToolkit : import.meta.url)("playwright");
+const moduleAnchor = fs.existsSync(fromToolkit) ? fromToolkit : path.join(pkg, "website", "package.json");
+const { chromium } = createRequire(moduleAnchor)("playwright");
 const dist = path.join(pkg, "website", "dist");
 const qaDir = outArg ? path.resolve(outArg) : path.join(pkg, "qa");
 const outDir = path.join(qaDir, "layout");
 const bandDir = path.join(outDir, "bands");
 const reportPath = path.join(qaDir, "layout-check.json");
 const BAND = 4096;
+const configuredBase = process.env.SITE_BASE || "./";
+const sitePrefix = configuredBase.startsWith("/") ? (configuredBase.endsWith("/") ? configuredBase : configuredBase + "/") : "/";
 fs.mkdirSync(bandDir, { recursive: true });
 for (const f of fs.readdirSync(bandDir)) if (f.endsWith(".png")) fs.rmSync(path.join(bandDir, f));
 if (fs.existsSync(reportPath)) {
@@ -37,7 +40,8 @@ if (fs.existsSync(reportPath)) {
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".json": "application/json",
   ".svg": "image/svg+xml", ".woff2": "font/woff2", ".woff": "font/woff" };
 const server = http.createServer((req, res) => {
-  let rel = decodeURIComponent(new URL(req.url, "http://x").pathname).replace(/^\/+/, "") || "index.html";
+  const requestPath = decodeURIComponent(new URL(req.url, "http://x").pathname);
+  let rel = (requestPath.startsWith(sitePrefix) ? requestPath.slice(sitePrefix.length) : requestPath.replace(/^\/+/, "")) || "index.html";
   const file = path.join(dist, rel);
   if (!file.startsWith(dist) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) {
     res.writeHead(404, { "content-type": TYPES[".html"] });
@@ -196,7 +200,7 @@ try {
   for (const v of VIEWS) {
     const context = await browser.newContext({ viewport: { width: v.width, height: v.height } });
     const page = await context.newPage();
-    await page.goto(origin + "/", { waitUntil: "domcontentloaded" });
+    await page.goto(origin + sitePrefix, { waitUntil: "domcontentloaded" });
     await page.waitForSelector("#main[data-ready]", { state: "attached", timeout: 15000 });
     await page.evaluate(() => document.querySelectorAll("details").forEach((d) => { d.open = true; }));
     if (v.text !== 100) await page.evaluate((s) => { document.documentElement.style.fontSize = s + "%"; }, v.text);
@@ -233,7 +237,7 @@ try {
   for (const v of [VIEWS[0], VIEWS[4]]) {
     const context = await browser.newContext({ viewport: { width: v.width, height: v.height } });
     const page = await context.newPage();
-    await page.goto(origin + "/no-such-page", { waitUntil: "domcontentloaded" });
+    await page.goto(origin + sitePrefix + "no-such-page", { waitUntil: "domcontentloaded" });
     if (v.text !== 100) await page.evaluate((s) => { document.documentElement.style.fontSize = s + "%"; }, v.text);
     await page.waitForTimeout(300);
     checkSkip(`404 ${v.name}`, await page.evaluate(skipLinkState));
